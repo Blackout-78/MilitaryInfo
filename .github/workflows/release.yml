@@ -62,5 +62,6 @@ jobs:
           cp "$APK" "MilitaryInfo-${TAG}.apk"
           TITLE=$(head -n 1 RELEASE_NOTES.md)
           tail -n +3 RELEASE_NOTES.md > "$RUNNER_TEMP/notes.md"
+          printf '\nMockup:\n![MilitaryInfo mockup](https://raw.githubusercontent.com/Blackout-78/MilitaryInfo/main/docs/mockups/android.png)\n' >> "$RUNNER_TEMP/notes.md"
           gh release create "$TAG" "MilitaryInfo-${TAG}.apk" \
             --target "$GITHUB_SHA" --title "$TITLE" --notes-file "$RUNNER_TEMP/notes.md"

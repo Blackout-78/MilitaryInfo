@@ -1,5 +1,7 @@
 # MilitaryInfo
 
+![MilitaryInfo mockup](https://raw.githubusercontent.com/Blackout-78/MilitaryInfo/main/docs/mockups/android.png)
+
 Offline Android reference for US military uniforms, medals, ribbons, badges, devices, and rank insignia, World War I to today. Night style (dark navy and charcoal). No internet permission, no accounts, no tracking. Updates come only from GitHub Releases.
 
 ## Data
