@@ -1,3 +1,10 @@
+## 0.24.0
+- New layout, as in the approved mockup: Home has a search bar and one row per branch (Army, Marine Corps, Navy, Air Force, Space Force, Coast Guard). Each branch opens a page with Wars, Uniforms, Badges, Ribbons, Medals, Patches and Ranks. The bottom tabs are gone, and Settings is a button at the top right of Home.
+- Search on Home looks through every entry.
+- Wars is empty for now and says so.
+
+![Home and branch page mockup](https://raw.githubusercontent.com/Blackout-78/MilitaryInfo/main/docs/mockups/home-and-branch-0.24.0.png)
+
 ## 0.23.0
 - Army: added 37 ribbons and unit awards, 11 ribbon devices and 55 badges (combat badge award levels, master badges, parachutist, ID and marksmanship badges). Each badge says how it is earned and is marked Sourced and confirmed or Unsourced.
 - New entries are marked Unverified until checked against AR 600-8-22 (2024). Their pictures are not bundled yet.

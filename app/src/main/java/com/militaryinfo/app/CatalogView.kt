@@ -16,15 +16,19 @@ import android.widget.ListView
 
 class CatalogView(
     context: Context,
-    private val tab: Tab,
-    entries: List<Entry>,
+    private val title: String,
+    private val hint: String,
+    private val all: List<Entry>,
     emptyMessage: String,
+    private val fixedBranch: Boolean,
+    private val isRanks: Boolean,
+    initialQuery: String,
+    private val onBack: () -> Unit,
     private val onOpen: (Entry) -> Unit
 ) : LinearLayout(context) {
 
-    private val all: List<Entry> = entries.filter { it.tab == tab.key }
     private var shown: List<Entry> = all
-    private var query: String = ""
+    private var query: String = initialQuery
     private var branch: String? = null
     private var era: String? = null
     private var group: String? = null
@@ -48,15 +52,19 @@ class CatalogView(
         orientation = VERTICAL
         val side = context.dp(16)
 
-        addView(context.label(tab.title, 22f, medium = true), lp().margins(side, context.dp(8), side, context.dp(10)))
+        val head = context.label("\u2039  $title", 22f, medium = true)
+        head.setOnClickListener { onBack() }
+        addView(head, lp().margins(side, context.dp(8), side, context.dp(10)))
         addView(searchField(), lp().margins(side, 0, side, context.dp(10)))
 
-        val branchOptions = listOf<Pair<String?, String>>(null to "All") +
-            Branches.all.map { it to Branches.short(it) }
-        addView(
-            ChipRow(context, branchOptions) { branch = it; refresh() }.view,
-            lp().margins(side, 0, 0, context.dp(8))
-        )
+        if (!fixedBranch) {
+            val branchOptions = listOf<Pair<String?, String>>(null to "All") +
+                Branches.all.map { it to Branches.short(it) }
+            addView(
+                ChipRow(context, branchOptions) { branch = it; refresh() }.view,
+                lp().margins(side, 0, 0, context.dp(8))
+            )
+        }
 
         val eraOptions = listOf<Pair<String?, String>>(null to "Any era") +
             Eras.all.map { it.first to it.second }
@@ -74,7 +82,7 @@ class CatalogView(
             )
         }
 
-        if (tab == Tab.RANKS) {
+        if (isRanks) {
             val genderOptions = listOf<Pair<String?, String>>(
                 null to "Male and female", "male" to "Male", "female" to "Female"
             )
@@ -101,7 +109,8 @@ class CatalogView(
     }
 
     private fun searchField(): EditText = EditText(context).apply {
-        hint = tab.searchHint
+        hint = this@CatalogView.hint
+        setText(query)
         setHintTextColor(Night.muted)
         setTextColor(Night.text)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)

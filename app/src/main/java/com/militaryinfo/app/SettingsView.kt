@@ -18,7 +18,8 @@ object AppInfo {
 class SettingsView(
     context: Context,
     entries: List<Entry>,
-    loadError: String?
+    loadError: String?,
+    onBack: () -> Unit = {}
 ) : ScrollView(context) {
 
     init {
@@ -27,7 +28,9 @@ class SettingsView(
             orientation = LinearLayout.VERTICAL
             setPadding(context.dp(16), context.dp(8), context.dp(16), context.dp(40))
         }
-        body.addView(context.label("Settings", 22f, medium = true), lp().margins(b = context.dp(14)))
+        val head = context.label("\u2039  Settings", 22f, medium = true)
+        head.setOnClickListener { onBack() }
+        body.addView(head, lp().margins(b = context.dp(14)))
 
         body.addView(
             card(

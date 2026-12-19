@@ -119,3 +119,31 @@ data class Entry(
         return tagged.any { it == gender || it == "any" }
     }
 }
+
+enum class Section(val title: String, val hint: String) {
+    WARS("Wars", "Search wars"),
+    UNIFORMS("Uniforms", "Search BDU, Woodland, pinks and greens"),
+    BADGES("Badges", "Search badge, tab, qualification"),
+    RIBBONS("Ribbons", "Search ribbon, device"),
+    MEDALS("Medals", "Search medal, award"),
+    PATCHES("Patches", "Search division, airborne, tab"),
+    RANKS("Ranks", "Search sergeant, captain, admiral");
+
+    fun pool(all: List<Entry>, branch: String): List<Entry> {
+        val ofBranch = all.filter { it.branches.contains(branch) }
+        val ribbonGroups = setOf("Ribbons", "Service ribbons", "Devices")
+        return when (this) {
+            WARS -> emptyList()
+            UNIFORMS -> ofBranch.filter { it.tab == "uniforms" }
+            BADGES -> ofBranch.filter { it.tab == "badges" }
+            RIBBONS -> ofBranch.filter { it.tab == "medals" && it.group in ribbonGroups }
+            MEDALS -> ofBranch.filter { it.tab == "medals" && it.group !in ribbonGroups }
+            PATCHES -> ofBranch.filter { it.tab == "patches" }
+            RANKS -> ofBranch.filter { it.tab == "ranks" }
+        }
+    }
+}
+
+object BranchOrder {
+    val all: List<String> = listOf("Army", "Marine Corps", "Navy", "Air Force", "Space Force", "Coast Guard")
+}
