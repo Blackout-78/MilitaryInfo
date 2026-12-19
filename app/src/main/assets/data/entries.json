@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "0.23.0-army-ribbons-badges",
+  "dataVersion": "0.24.2-army-pictures",
   "entries": [
     {
       "id": "u-rule-ssi",
@@ -20906,7 +20906,8 @@
         "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Infantry_Badge.svg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-cib.png"
     },
     {
       "id": "b-combat-infantryman-badge-second-award",
@@ -20919,7 +20920,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Infantry or Special Forces Soldier, colonel or below, in an infantry, ranger or Special Forces unit of brigade size or smaller. Must be personally present and under fire in active ground combat. One award per qualifying period.",
+      "summary": "Infantry or Special Forces Soldier, colonel or below, in an infantry, ranger or Special Forces unit of brigade size or smaller. Must be personally present and under fire in active ground combat. One award per qualifying period. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 1943-11-15",
         "Source status: Sourced and confirmed"
@@ -20935,7 +20936,8 @@
         "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/CIB2.svg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-cib.png"
     },
     {
       "id": "b-combat-infantryman-badge-third-award",
@@ -20948,7 +20950,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Infantry or Special Forces Soldier, colonel or below, in an infantry, ranger or Special Forces unit of brigade size or smaller. Must be personally present and under fire in active ground combat. One award per qualifying period.",
+      "summary": "Infantry or Special Forces Soldier, colonel or below, in an infantry, ranger or Special Forces unit of brigade size or smaller. Must be personally present and under fire in active ground combat. One award per qualifying period. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 1943-11-15",
         "Source status: Sourced and confirmed"
@@ -20964,7 +20966,8 @@
         "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/CIB3.svg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-cib.png"
     },
     {
       "id": "b-combat-medical-badge-first-award",
@@ -20993,7 +20996,8 @@
         "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Medical_Badge%2C_1st_award.svg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-cmb.png"
     },
     {
       "id": "b-combat-medical-badge-second-award",
@@ -21006,7 +21010,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Army Medical Department member, colonel or below, assigned or attached to a ground combat arms unit of brigade size or smaller, giving medical care while the enemy is engaging that unit.",
+      "summary": "Army Medical Department member, colonel or below, assigned or attached to a ground combat arms unit of brigade size or smaller, giving medical care while the enemy is engaging that unit. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 1945-01",
         "Source status: Sourced and confirmed"
@@ -21022,7 +21026,8 @@
         "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/CombatMed2ndAwdBadge.jpg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-cmb.png"
     },
     {
       "id": "b-combat-medical-badge-third-award",
@@ -21035,7 +21040,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Army Medical Department member, colonel or below, assigned or attached to a ground combat arms unit of brigade size or smaller, giving medical care while the enemy is engaging that unit.",
+      "summary": "Army Medical Department member, colonel or below, assigned or attached to a ground combat arms unit of brigade size or smaller, giving medical care while the enemy is engaging that unit. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 1945-01",
         "Source status: Sourced and confirmed"
@@ -21051,7 +21056,8 @@
         "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Combat_Medical_Badge_3rd_Award.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-cmb.png"
     },
     {
       "id": "b-combat-action-badge-first-award",
@@ -21080,7 +21086,8 @@
         "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Action_Badge.svg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-cab.png"
     },
     {
       "id": "b-combat-action-badge-second-award",
@@ -21093,7 +21100,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+      "summary": "Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2005-05-02",
         "Source status: Sourced and confirmed"
@@ -21109,7 +21116,8 @@
         "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Action_Badge_2x_Award.jpg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-cab.png"
     },
     {
       "id": "b-combat-action-badge-third-award",
@@ -21122,7 +21130,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+      "summary": "Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2005-05-02",
         "Source status: Sourced and confirmed"
@@ -21138,7 +21146,8 @@
         "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Action_Badge_3x_Award.jpg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-cab.png"
     },
     {
       "id": "b-combat-action-badge-fourth-award",
@@ -21151,7 +21160,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+      "summary": "Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2005-05-02",
         "Source status: Sourced and confirmed"
@@ -21167,7 +21176,8 @@
         "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Action_Badge_x4_Award.jpg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-cab.png"
     },
     {
       "id": "b-master-combat-infantryman-badge-first-award",
@@ -21196,7 +21206,8 @@
         "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Infantryman_Badge.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcib.png"
     },
     {
       "id": "b-master-combat-infantryman-badge-second-award",
@@ -21209,7 +21220,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+      "summary": "Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2024-10-09",
         "Source status: Sourced and confirmed"
@@ -21225,7 +21236,8 @@
         "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Infantryman_Badge_2nd_Award.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcib.png"
     },
     {
       "id": "b-master-combat-infantryman-badge-third-award",
@@ -21238,7 +21250,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+      "summary": "Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2024-10-09",
         "Source status: Sourced and confirmed"
@@ -21254,7 +21266,8 @@
         "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Infantryman_Badge_3rd_Award.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcib.png"
     },
     {
       "id": "b-master-combat-infantryman-badge-fourth-award",
@@ -21267,7 +21280,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+      "summary": "Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2024-10-09",
         "Source status: Sourced and confirmed"
@@ -21283,7 +21296,8 @@
         "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Infantryman_Badge_4th_Award.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcib.png"
     },
     {
       "id": "b-master-combat-medical-badge-first-award",
@@ -21312,7 +21326,8 @@
         "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Medical_Badge.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcmb.png"
     },
     {
       "id": "b-master-combat-medical-badge-second-award",
@@ -21325,7 +21340,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+      "summary": "Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2024-10-09",
         "Source status: Sourced and confirmed"
@@ -21341,7 +21356,8 @@
         "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Medical_Badge_2nd_Award.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcmb.png"
     },
     {
       "id": "b-master-combat-medical-badge-third-award",
@@ -21354,7 +21370,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+      "summary": "Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2024-10-09",
         "Source status: Sourced and confirmed"
@@ -21370,7 +21386,8 @@
         "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Medical_Badge_3rd_Award.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcmb.png"
     },
     {
       "id": "b-master-combat-medical-badge-fourth-award",
@@ -21383,7 +21400,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+      "summary": "Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2024-10-09",
         "Source status: Sourced and confirmed"
@@ -21399,7 +21416,8 @@
         "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Medical_Badge_4th_Award.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcmb.png"
     },
     {
       "id": "b-master-combat-action-badge-first-award",
@@ -21430,7 +21448,8 @@
         "Army.mil: first Master Combat Badge - https://www.army.mil/article/285712",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Action_Badge.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcab.png"
     },
     {
       "id": "b-master-combat-action-badge-second-award",
@@ -21443,7 +21462,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+      "summary": "Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2024-10-09",
         "Source status: Unsourced - design/description, star color"
@@ -21461,7 +21480,8 @@
         "Army.mil: first Master Combat Badge - https://www.army.mil/article/285712",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Master_Combat_Action_Badge_2x_Award.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcab.png"
     },
     {
       "id": "b-master-combat-action-badge-third-award",
@@ -21474,7 +21494,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+      "summary": "Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2024-10-09",
         "Source status: Unsourced - design/description, star color"
@@ -21492,7 +21512,8 @@
         "Army.mil: first Master Combat Badge - https://www.army.mil/article/285712",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Master_Combat_Action_Badge_3x_Award.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcab.png"
     },
     {
       "id": "b-master-combat-action-badge-fourth-award",
@@ -21505,7 +21526,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+      "summary": "Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Established: 2024-10-09",
         "Source status: Unsourced - design/description, star color"
@@ -21523,7 +21544,8 @@
         "Army.mil: first Master Combat Badge - https://www.army.mil/article/285712",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Master_Combat_Action_Badge_4x_Award.png (picture fetched at build time, not bundled yet)",
         "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
-      ]
+      ],
+      "image": "badges/b-mcab.png"
     },
     {
       "id": "b-army-aviator-badge-basic-senior-master",
@@ -21551,7 +21573,8 @@
         "32 CFR 578.80 (2008) - https://chanrobles.com/usa/uslaws/cfr/title32/32-3.1.1.6.27.0.15.80.php",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/ArmyAvitBadge.gif (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-aviator.png"
     },
     {
       "id": "b-flight-surgeon-badge-basic-senior-master",
@@ -21579,7 +21602,8 @@
         "Wikipedia: Flight Surgeon Badge (United States) - https://en.wikipedia.org/wiki/Flight_Surgeon_Badge_(United_States)",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/USArmy_FlightSurgeon_Badge.svg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-flight-surgeon.png"
     },
     {
       "id": "b-aviation-badge-basic-senior-master",
@@ -21607,7 +21631,8 @@
         "Army Study Guide: Aviation Badges - https://www.armystudyguide.com/content/Badges_and_Tabs/Information/aviation-badges.shtml",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Aviation_Badge.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-aviation.png"
     },
     {
       "id": "b-explosive-ordnance-disposal-eod-badge-basic-senior-master",
@@ -21635,7 +21660,8 @@
         "Wikipedia: Explosive Ordnance Disposal Badge - https://en.wikipedia.org/wiki/Explosive_Ordnance_Disposal_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Master_EOD_%28US_Army%29.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-eod.png"
     },
     {
       "id": "b-parachutist-badge-basic",
@@ -21663,7 +21689,8 @@
         "Wikipedia: Parachutist Badge (United States) - https://en.wikipedia.org/wiki/Parachutist_Badge_(United_States)",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Airborne_basic_parachutist_badge.gif (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-parachutist.png"
     },
     {
       "id": "b-space-badge-basic-senior-command",
@@ -21690,7 +21717,8 @@
         "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
         "Wikipedia: Space Badge - https://en.wikipedia.org/wiki/Space_Badge",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-space.png"
     },
     {
       "id": "b-driver-and-mechanic-badge",
@@ -21718,7 +21746,8 @@
         "Wikipedia: Driver and Mechanic Badge - https://en.wikipedia.org/wiki/Driver_and_Mechanic_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Driver_and_Mechanic_Badge.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-driver-tech.png"
     },
     {
       "id": "b-army-physical-fitness-badge",
@@ -21804,7 +21833,8 @@
         "Wikipedia: Presidential Service Badge - https://en.wikipedia.org/wiki/Presidential_Service_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_-_Presidential_Service_Badge.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-presidential.png"
     },
     {
       "id": "b-vice-presidential-service-identification-badge",
@@ -21831,7 +21861,8 @@
         "Executive Order 11926 - https://www.archives.gov/federal-register/codification/executive-order/11926.html",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_-_Vice_Presidential_Service_Badge.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-vice-presidential.png"
     },
     {
       "id": "b-secretary-of-defense-identification-badge",
@@ -21859,7 +21890,8 @@
         "Wikipedia: OSD Identification Badge - https://www.wikipedia.com/wiki/Secretary_of_Defense_Identification_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Office_of_the_Secretary_of_Defense_identification_badge.svg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-osd-id.png"
     },
     {
       "id": "b-combat-service-identification-badge",
@@ -22053,7 +22085,8 @@
         "Army.mil: NCOA cadre awarded new badge - https://www.army.mil/article/142626/ncoa_cadre_awarded_new_badge_for_instructors",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Instructor_ID_Badge.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-instructor.png"
     },
     {
       "id": "b-retired-service-identification-badge",
@@ -22393,7 +22426,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Make a combat jump. Stars are added per jump.",
+      "summary": "Make a combat jump. Stars are added per jump. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Source status: Sourced and confirmed"
       ],
@@ -22408,7 +22441,8 @@
         "Wikipedia: Parachutist Badge (United States) - https://en.wikipedia.org/wiki/Parachutist_Badge_(United_States)",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Parachutist_Badges_with_Combat_Jump_Devices.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-parachutist.png"
     },
     {
       "id": "b-military-free-fall-badge-with-combat-jump-devices-master",
@@ -22421,7 +22455,7 @@
       "eras": [
         "modern"
       ],
-      "summary": "Make combat free fall jumps. Stars are added per jump.",
+      "summary": "Make combat free fall jumps. Stars are added per jump. Picture shows the base design; added stars or devices are not drawn.",
       "facts": [
         "Source status: Sourced and confirmed"
       ],
@@ -22436,7 +22470,8 @@
         "Wikipedia: Military Freefall Parachutist Badge - https://en.wikipedia.org/wiki/Military_Freefall_Parachutist_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Military_Freefall_Parachutist_Badges_with_Combat_Jump_Devices.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-freefall.png"
     },
     {
       "id": "m-aerial-achievement-medal",
