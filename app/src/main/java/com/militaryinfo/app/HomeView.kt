@@ -6,6 +6,7 @@ import android.view.Gravity
 import android.view.View
 import android.view.inputmethod.EditorInfo
 import android.widget.EditText
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ScrollView
 
@@ -22,10 +23,14 @@ class HomeView(
 
         val bar = LinearLayout(context).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
         bar.addView(context.label("MilitaryInfo", 22f, medium = true), lp(0, WRAP, 1f))
-        val settings = context.label("Settings", 13f, Night.accent, medium = true)
-        settings.setPadding(context.dp(10), context.dp(8), context.dp(10), context.dp(8))
-        settings.setOnClickListener { onSettings() }
-        bar.addView(settings, lp(WRAP, WRAP))
+        val settings = ImageView(context).apply {
+            setImageResource(R.drawable.ic_settings)
+            setColorFilter(Night.text)
+            contentDescription = "Settings"
+            setPadding(context.dp(8), context.dp(8), context.dp(8), context.dp(8))
+            setOnClickListener { onSettings() }
+        }
+        bar.addView(settings, lp(context.dp(44), context.dp(44)))
         col.addView(bar, lp().margins(side, context.dp(10), side, context.dp(10)))
 
         val search = EditText(context).apply {
@@ -47,7 +52,6 @@ class HomeView(
         col.addView(search, lp().margins(side, 0, side, context.dp(14)))
 
         BranchOrder.all.forEach { b ->
-            val n = entries.count { it.branches.contains(b) }
             val row = LinearLayout(context).apply {
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER_VERTICAL
@@ -59,7 +63,6 @@ class HomeView(
             val icon = View(context).apply { background = context.box(Night.raised, null, 10) }
             row.addView(icon, lp(context.dp(30), context.dp(30)).margins(r = context.dp(16)))
             row.addView(context.label(b, 17f, medium = true), lp(0, WRAP, 1f))
-            row.addView(context.label("$n", 12f, Night.muted), lp(WRAP, WRAP))
             col.addView(row, lp().margins(side, 0, side, context.dp(10)))
         }
         addView(col, LayoutParams(MATCH, WRAP))

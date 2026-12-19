@@ -21,7 +21,6 @@ class BranchView(
         col.addView(head, lp().margins(side, context.dp(10), side, context.dp(10)))
 
         Section.entries.forEach { s ->
-            val n = s.pool(entries, branch).size
             val row = LinearLayout(context).apply {
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER_VERTICAL
@@ -31,7 +30,6 @@ class BranchView(
                 setOnClickListener { onSection(s) }
             }
             row.addView(context.label(s.title, 17f, medium = true), lp(0, WRAP, 1f))
-            row.addView(context.label(if (n > 0) "$n" else "Soon", 12f, Night.muted), lp(WRAP, WRAP))
             col.addView(row, lp().margins(side, 0, side, context.dp(10)))
         }
         addView(col, LayoutParams(MATCH, WRAP))
