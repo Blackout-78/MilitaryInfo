@@ -1,0 +1,17 @@
+name: Army pictures
+on: workflow_dispatch
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - run: pip install pillow
+      - run: python3 tools/fetch_army_pictures.py
+      - run: python3 tools/find_army_pictures2.py
+      - name: Publish to scratch branches
+        run: |
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          (cd out && git init -q -b army-final && git config user.email a@b.c && git config user.name bot && git add -A && git commit -q -m pictures && git push -q -f "$U" army-final)
+          (cd cands2 && git init -q -b army-cands2 && git config user.email a@b.c && git config user.name bot && git add -A && git commit -q -m cands && git push -q -f "$U" army-cands2)
