@@ -10,10 +10,10 @@ jobs:
       - run: pip install pillow
       - run: python3 tools/fetch_army_pictures.py
       - run: python3 tools/find_army_pictures2.py
-      - run: python3 tools/find_army_pictures3.py
+      - run: python3 tools/fetch_army_pictures4.py
       - name: Publish to scratch branches
         run: |
           U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           (cd out && git init -q -b army-final && git config user.email a@b.c && git config user.name bot && git add -A && git commit -q -m pictures && git push -q -f "$U" army-final)
-          (cd cands3 && git init -q -b army-cands3 && git config user.email a@b.c && git config user.name bot && git add -A && git commit -q -m cands3 && git push -q -f "$U" army-cands3)
+          (cd out4 && git init -q -b army-final4 && git config user.email a@b.c && git config user.name bot && git add -A && git commit -q -m final4 && git push -q -f "$U" army-final4)
           (cd cands2 && git init -q -b army-cands2 && git config user.email a@b.c && git config user.name bot && git add -A && git commit -q -m cands && git push -q -f "$U" army-cands2)
