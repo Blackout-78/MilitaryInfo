@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "0.22.6-deuce-group",
+  "dataVersion": "0.23.0-army-ribbons-badges",
   "entries": [
     {
       "id": "u-rule-ssi",
@@ -20878,6 +20878,3020 @@
       ],
       "yearFrom": null,
       "yearTo": null
+    },
+    {
+      "id": "b-combat-infantryman-badge-first-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Combat Infantryman Badge, First Award (CIB)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver-bordered blue bar with a musket, inside a silver oak wreath. A star is added to the upper wreath for each later qualifying period (WWII, Korea, 1961-1995 operations, War on Terror).",
+      "facts": [
+        "How earned: Infantry or Special Forces Soldier, colonel or below, in an infantry, ranger or Special Forces unit of brigade size or smaller. Must be personally present and under fire in active ground combat. One award per qualifying period.",
+        "Criteria: Infantry or Special Forces Soldier, colonel or below, in an infantry, ranger or Special Forces unit of brigade size or smaller. Must be personally present and under fire in active ground combat. One award per qualifying period.",
+        "Established: 1943-11-15",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "CIB",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Infantry_Badge.svg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-combat-infantryman-badge-second-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Combat Infantryman Badge, Second Award (CIB)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver-bordered blue bar with a musket, inside a silver oak wreath. A star is added to the upper wreath for each later qualifying period (WWII, Korea, 1961-1995 operations, War on Terror).",
+      "facts": [
+        "How earned: Infantry or Special Forces Soldier, colonel or below, in an infantry, ranger or Special Forces unit of brigade size or smaller. Must be personally present and under fire in active ground combat. One award per qualifying period.",
+        "Criteria: Infantry or Special Forces Soldier, colonel or below, in an infantry, ranger or Special Forces unit of brigade size or smaller. Must be personally present and under fire in active ground combat. One award per qualifying period.",
+        "Established: 1943-11-15",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "CIB",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/CIB2.svg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-combat-infantryman-badge-third-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Combat Infantryman Badge, Third Award (CIB)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver-bordered blue bar with a musket, inside a silver oak wreath. A star is added to the upper wreath for each later qualifying period (WWII, Korea, 1961-1995 operations, War on Terror).",
+      "facts": [
+        "How earned: Infantry or Special Forces Soldier, colonel or below, in an infantry, ranger or Special Forces unit of brigade size or smaller. Must be personally present and under fire in active ground combat. One award per qualifying period.",
+        "Criteria: Infantry or Special Forces Soldier, colonel or below, in an infantry, ranger or Special Forces unit of brigade size or smaller. Must be personally present and under fire in active ground combat. One award per qualifying period.",
+        "Established: 1943-11-15",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "CIB",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/CIB3.svg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-combat-medical-badge-first-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Combat Medical Badge, First Award (CMB)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Badge with silver wreaths. Stars around the badge show later awards. The sources I read do not name the center symbol.",
+      "facts": [
+        "How earned: Army Medical Department member, colonel or below, assigned or attached to a ground combat arms unit of brigade size or smaller, giving medical care while the enemy is engaging that unit.",
+        "Criteria: Army Medical Department member, colonel or below, assigned or attached to a ground combat arms unit of brigade size or smaller, giving medical care while the enemy is engaging that unit.",
+        "Established: 1945-01",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "CMB",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Medical_Badge%2C_1st_award.svg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-combat-medical-badge-second-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Combat Medical Badge, Second Award (CMB)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Badge with silver wreaths. Stars around the badge show later awards. The sources I read do not name the center symbol.",
+      "facts": [
+        "How earned: Army Medical Department member, colonel or below, assigned or attached to a ground combat arms unit of brigade size or smaller, giving medical care while the enemy is engaging that unit.",
+        "Criteria: Army Medical Department member, colonel or below, assigned or attached to a ground combat arms unit of brigade size or smaller, giving medical care while the enemy is engaging that unit.",
+        "Established: 1945-01",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "CMB",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/CombatMed2ndAwdBadge.jpg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-combat-medical-badge-third-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Combat Medical Badge, Third Award (CMB)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Badge with silver wreaths. Stars around the badge show later awards. The sources I read do not name the center symbol.",
+      "facts": [
+        "How earned: Army Medical Department member, colonel or below, assigned or attached to a ground combat arms unit of brigade size or smaller, giving medical care while the enemy is engaging that unit.",
+        "Criteria: Army Medical Department member, colonel or below, assigned or attached to a ground combat arms unit of brigade size or smaller, giving medical care while the enemy is engaging that unit.",
+        "Established: 1945-01",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "CMB",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Combat_Medical_Badge_3rd_Award.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-combat-action-badge-first-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Combat Action Badge, First Award (CAB)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver badge: a bayonet over a grenade on a silver rectangle, held by an oak wreath. Second award adds one star, third adds two.",
+      "facts": [
+        "How earned: Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+        "Criteria: Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+        "Established: 2005-05-02",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "CAB",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Action_Badge.svg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-combat-action-badge-second-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Combat Action Badge, Second Award (CAB)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver badge: a bayonet over a grenade on a silver rectangle, held by an oak wreath. Second award adds one star, third adds two.",
+      "facts": [
+        "How earned: Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+        "Criteria: Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+        "Established: 2005-05-02",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "CAB",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Action_Badge_2x_Award.jpg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-combat-action-badge-third-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Combat Action Badge, Third Award (CAB)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver badge: a bayonet over a grenade on a silver rectangle, held by an oak wreath. Second award adds one star, third adds two.",
+      "facts": [
+        "How earned: Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+        "Criteria: Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+        "Established: 2005-05-02",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "CAB",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Action_Badge_3x_Award.jpg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-combat-action-badge-fourth-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Combat Action Badge, Fourth Award (CAB)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver badge: a bayonet over a grenade on a silver rectangle, held by an oak wreath. Second award adds one star, third adds two.",
+      "facts": [
+        "How earned: Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+        "Criteria: Any Army Soldier outside the infantry, Special Forces and medical specialties who is personally present and under hostile fire, doing duties tied to the unit's combat mission, on or after 11 Sep 2001 (War on Terror only). One award per qualifying period.",
+        "Established: 2005-05-02",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "CAB",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Action_Badge_x4_Award.jpg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-master-combat-infantryman-badge-first-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Infantryman Badge, First Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Same design as the Combat Infantryman Badge with a gold wreath. Stars show later awards.",
+      "facts": [
+        "How earned: Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+        "Criteria: Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+        "Established: 2024-10-09",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Master Combat Infantryman Badge, First Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Infantryman_Badge.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-infantryman-badge-second-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Infantryman Badge, Second Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Same design as the Combat Infantryman Badge with a gold wreath. Stars show later awards.",
+      "facts": [
+        "How earned: Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+        "Criteria: Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+        "Established: 2024-10-09",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Master Combat Infantryman Badge, Second Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Infantryman_Badge_2nd_Award.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-infantryman-badge-third-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Infantryman Badge, Third Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Same design as the Combat Infantryman Badge with a gold wreath. Stars show later awards.",
+      "facts": [
+        "How earned: Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+        "Criteria: Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+        "Established: 2024-10-09",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Master Combat Infantryman Badge, Third Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Infantryman_Badge_3rd_Award.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-infantryman-badge-fourth-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Infantryman Badge, Fourth Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Same design as the Combat Infantryman Badge with a gold wreath. Stars show later awards.",
+      "facts": [
+        "How earned: Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+        "Criteria: Hold the Combat Infantryman Badge plus an expert badge (EIB, EFMB or ESB). Worn in place of the Combat Infantryman Badge.",
+        "Established: 2024-10-09",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Master Combat Infantryman Badge, Fourth Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Infantryman Badge - https://en.wikipedia.org/wiki/Combat_Infantryman_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Infantryman_Badge_4th_Award.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-medical-badge-first-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Medical Badge, First Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Same design as the Combat Medical Badge with gold wreaths. Stars show later awards.",
+      "facts": [
+        "How earned: Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+        "Criteria: Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+        "Established: 2024-10-09",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Master Combat Medical Badge, First Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Medical_Badge.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-medical-badge-second-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Medical Badge, Second Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Same design as the Combat Medical Badge with gold wreaths. Stars show later awards.",
+      "facts": [
+        "How earned: Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+        "Criteria: Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+        "Established: 2024-10-09",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Master Combat Medical Badge, Second Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Medical_Badge_2nd_Award.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-medical-badge-third-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Medical Badge, Third Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Same design as the Combat Medical Badge with gold wreaths. Stars show later awards.",
+      "facts": [
+        "How earned: Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+        "Criteria: Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+        "Established: 2024-10-09",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Master Combat Medical Badge, Third Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Medical_Badge_3rd_Award.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-medical-badge-fourth-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Medical Badge, Fourth Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Same design as the Combat Medical Badge with gold wreaths. Stars show later awards.",
+      "facts": [
+        "How earned: Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+        "Criteria: Hold the Combat Medical Badge plus an expert badge (EFMB, EIB or ESB). Worn in place of the Combat Medical Badge.",
+        "Established: 2024-10-09",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Master Combat Medical Badge, Fourth Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Medical Badge - https://en.wikipedia.org/wiki/Combat_Medical_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Medical_Badge_4th_Award.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-action-badge-first-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Action Badge, First Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Combat Action Badge design (bayonet over grenade) with gold wreaths. No star.",
+      "facts": [
+        "How earned: Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+        "Criteria: Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+        "Established: 2024-10-09",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Master Combat Action Badge, First Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
+        "Medals of America: Combat Action Badge (stars by award) - https://www.medalsofamerica.com/blog/combat-action-badge/",
+        "Army.mil: first Master Combat Badge - https://www.army.mil/article/285712",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Combat_Action_Badge.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-action-badge-second-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Action Badge, Second Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Combat Action Badge design (bayonet over grenade) with gold wreaths. One star at the top, as on the Combat Action Badge second award. Star color is not confirmed in a source.",
+      "facts": [
+        "How earned: Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+        "Criteria: Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+        "Established: 2024-10-09",
+        "Source status: Unsourced - design/description, star color"
+      ],
+      "remember": "Master Combat Action Badge, Second Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
+        "Medals of America: Combat Action Badge (stars by award) - https://www.medalsofamerica.com/blog/combat-action-badge/",
+        "Army.mil: first Master Combat Badge - https://www.army.mil/article/285712",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Master_Combat_Action_Badge_2x_Award.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-action-badge-third-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Action Badge, Third Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Combat Action Badge design (bayonet over grenade) with gold wreaths. Two stars at the top. Star color is not confirmed in a source.",
+      "facts": [
+        "How earned: Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+        "Criteria: Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+        "Established: 2024-10-09",
+        "Source status: Unsourced - design/description, star color"
+      ],
+      "remember": "Master Combat Action Badge, Third Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
+        "Medals of America: Combat Action Badge (stars by award) - https://www.medalsofamerica.com/blog/combat-action-badge/",
+        "Army.mil: first Master Combat Badge - https://www.army.mil/article/285712",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Master_Combat_Action_Badge_3x_Award.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-master-combat-action-badge-fourth-award",
+      "tab": "badges",
+      "group": "Combat badge",
+      "name": "Master Combat Action Badge, Fourth Award",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Combat Action Badge design (bayonet over grenade) with gold wreaths. Three stars at the top. Star color is not confirmed in a source.",
+      "facts": [
+        "How earned: Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+        "Criteria: Hold the Combat Action Badge plus an Expert Soldier, Expert Infantryman or Expert Field Medical Badge.",
+        "Established: 2024-10-09",
+        "Source status: Unsourced - design/description, star color"
+      ],
+      "remember": "Master Combat Action Badge, Fourth Award",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Combat Action Badge - https://en.wikipedia.org/wiki/Combat_Action_Badge",
+        "Medals of America: Combat Action Badge (stars by award) - https://www.medalsofamerica.com/blog/combat-action-badge/",
+        "Army.mil: first Master Combat Badge - https://www.army.mil/article/285712",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Master_Combat_Action_Badge_4x_Award.png (picture fetched at build time, not bundled yet)",
+        "Master badges: approval from the Army personnel notice; gold wreath from Wikipedia. Check against AR 670-1."
+      ]
+    },
+    {
+      "id": "b-army-aviator-badge-basic-senior-master",
+      "tab": "badges",
+      "group": "Special skill badge",
+      "name": "Army Aviator Badge (basic, senior, master)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Wings over a shield. A star above the shield means Senior. A star inside a laurel wreath means Master.",
+      "facts": [
+        "How earned: Basic: finish Army flight training and be designated an aviator in orders. Senior: 1,000 flight hours and 7 years from basic rating. Master: 2,000 hours and 15 years. (Hours from the 2008 regulation; one store site lists 1,500 and 3,000, so check AR 600-8-22.)",
+        "Criteria: Basic: finish Army flight training and be designated an aviator in orders. Senior: 1,000 flight hours and 7 years from basic rating. Master: 2,000 hours and 15 years. (Hours from the 2008 regulation; one store site lists 1,500 and 3,000, so check AR 600-8-22.)",
+        "Established: 1950-07-27",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Army Aviator Badge (basic, senior, master)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "Army Study Guide: Army Aviator Badge - https://armystudyguide.com/content/Badges_and_Tabs/Information/aviator.shtml",
+        "32 CFR 578.80 (2008) - https://chanrobles.com/usa/uslaws/cfr/title32/32-3.1.1.6.27.0.15.80.php",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/ArmyAvitBadge.gif (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-flight-surgeon-badge-basic-senior-master",
+      "tab": "badges",
+      "group": "Special skill badge",
+      "name": "Flight Surgeon Badge (basic, senior, master)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Aviator-style wings in three levels: Basic, Senior and Master. Exact design not confirmed in the sources I read.",
+      "facts": [
+        "How earned: Army Medical Corps officer (physician; Physician Assistants and nurse practitioners since 2011) who completes flight surgeon training and the requirements in the aviation regulation.",
+        "Criteria: Army Medical Corps officer (physician; Physician Assistants and nurse practitioners since 2011) who completes flight surgeon training and the requirements in the aviation regulation.",
+        "Established: 1956-12-28",
+        "Source status: Unsourced - design/description"
+      ],
+      "remember": "Flight Surgeon Badge (basic, senior, master)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "Army Study Guide: Flight Surgeon - https://armystudyguide.com/content/Badges_and_Tabs/Information/flight-surgeon.shtml",
+        "Wikipedia: Flight Surgeon Badge (United States) - https://en.wikipedia.org/wiki/Flight_Surgeon_Badge_(United_States)",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/USArmy_FlightSurgeon_Badge.svg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-aviation-badge-basic-senior-master",
+      "tab": "badges",
+      "group": "Special skill badge",
+      "name": "Aviation Badge (basic, senior, master)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Same wings as the Aviator badge with the Army coat of arms in place of the shield. Star above = Senior. Star in a laurel wreath = Master. Called the Aircraft Crewman Badge before 29 Feb 2000.",
+      "facts": [
+        "How earned: For crewmembers on flying status. Basic: aviation school training and in-flight duty (the minimum flight hours differ between sources). Senior: 7 years on flight status or 10 in the aviation career field. Master: 15 years on flight status or 17 in the field.",
+        "Criteria: For crewmembers on flying status. Basic: aviation school training and in-flight duty (the minimum flight hours differ between sources). Senior: 7 years on flight status or 10 in the aviation career field. Master: 15 years on flight status or 17 in the field.",
+        "Established: 1947-01-01",
+        "Source status: Unsourced - how earned"
+      ],
+      "remember": "Aviation Badge (basic, senior, master)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "Army Aviation Magazine: The Army Aviation Badge - https://armyaviationmagazine.com/?p=1326",
+        "Army Study Guide: Aviation Badges - https://www.armystudyguide.com/content/Badges_and_Tabs/Information/aviation-badges.shtml",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Aviation_Badge.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-explosive-ordnance-disposal-eod-badge-basic-senior-master",
+      "tab": "badges",
+      "group": "Special skill badge",
+      "name": "Explosive Ordnance Disposal (EOD) Badge (basic, senior, master)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Wreath around a three-finned bomb with lightning bolts and a shield.",
+      "facts": [
+        "How earned: Graduate the EOD course. Senior badge follows 3 to 5 years, master 7 to 15 years including a senior supervisory job. (Sources differ on the Army course length.)",
+        "Criteria: Graduate the EOD course. Senior badge follows 3 to 5 years, master 7 to 15 years including a senior supervisory job. (Sources differ on the Army course length.)",
+        "Established: 1950s",
+        "Source status: Unsourced - how earned"
+      ],
+      "remember": "EOD",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Explosive Ordnance Disposal Badge - https://en.wikipedia.org/wiki/Explosive_Ordnance_Disposal_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Master_EOD_%28US_Army%29.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-parachutist-badge-basic",
+      "tab": "badges",
+      "group": "Special skill badge",
+      "name": "Parachutist Badge (basic)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Jump wings with a parachute.",
+      "facts": [
+        "How earned: Complete the Basic Airborne Course: ground, tower and jump phases, five jumps.",
+        "Criteria: Complete the Basic Airborne Course: ground, tower and jump phases, five jumps.",
+        "Established: 1941-03",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Parachutist Badge (basic)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Parachutist Badge (United States) - https://en.wikipedia.org/wiki/Parachutist_Badge_(United_States)",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Airborne_basic_parachutist_badge.gif (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-space-badge-basic-senior-command",
+      "tab": "badges",
+      "group": "Special skill badge",
+      "name": "Space Badge (basic, senior, command)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Design not described for the Army version in the sources I read.",
+      "facts": [
+        "How earned: Complete Air Force or Army space or satellite systems courses, then serve 12 months (Active Army) or 24 months (Reserve and Guard) in a space job. FA-40A Space Operations Officer graduates also receive it.",
+        "Criteria: Complete Air Force or Army space or satellite systems courses, then serve 12 months (Active Army) or 24 months (Reserve and Guard) in a space job. FA-40A Space Operations Officer graduates also receive it.",
+        "Established: 2006",
+        "Source status: Unsourced - design/description"
+      ],
+      "remember": "Space Badge (basic, senior, command)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Space Badge - https://en.wikipedia.org/wiki/Space_Badge",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-driver-and-mechanic-badge",
+      "tab": "badges",
+      "group": "Special skill badge",
+      "name": "Driver and Mechanic Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Badge with bars for the skill: DRIVER-A, -M, -T, -W, MECHANIC and OPERATOR-S.",
+      "facts": [
+        "How earned: Complete training and meet the standard. Example for wheeled vehicles: 12 months as a driver, 8,000 miles, and no accidents or violations.",
+        "Criteria: Complete training and meet the standard. Example for wheeled vehicles: 12 months as a driver, 8,000 miles, and no accidents or violations.",
+        "Established: 1942-07",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Driver and Mechanic Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Driver and Mechanic Badge - https://en.wikipedia.org/wiki/Driver_and_Mechanic_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Driver_and_Mechanic_Badge.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-army-physical-fitness-badge",
+      "tab": "badges",
+      "group": "Special skill badge",
+      "name": "Army Physical Fitness Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Badge sewn on the upper left of the Army physical training shirt. Worn only on the PT uniform.",
+      "facts": [
+        "How earned: Under the old Army Physical Fitness Test: 270 or more points, with at least 90 in each event. That test has been replaced (new tests in 2022 and June 2025), so the current standard is not verified.",
+        "Criteria: Under the old Army Physical Fitness Test: 270 or more points, with at least 90 in each event. That test has been replaced (new tests in 2022 and June 2025), so the current standard is not verified.",
+        "Established: 1986-06-25",
+        "Source status: Unsourced - how earned",
+        "Rescinded by AR 600-8-22 dated 19 Jan 2024 (effective 19 Feb 2024). Not a current badge. Keep for the Cold War/GWOT era later."
+      ],
+      "remember": "Army Physical Fitness Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "historical",
+      "sources": [
+        "Military Wiki: Physical Fitness Badge - https://military-history.fandom.com/wiki/Physical_Fitness_Badge",
+        "Army Fitness Test - https://www.army.mil/aft/",
+        "AR 600-8-22 (19 Jan 2024), summary of change - https://ri.ng.mil/Portals/31/Documents/MILITARY AWARDS AR_600-8-22.pdf",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/United_States_Army_Physical_Fitness_Badge.gif (picture fetched at build time, not bundled yet)",
+        "Rescinded: AR 600-8-22 (19 Jan 2024) summary of change. Authorized 25 Jun 1986. Flagged historical, not current."
+      ]
+    },
+    {
+      "id": "b-airborne-tab",
+      "tab": "badges",
+      "group": "Tab",
+      "name": "Airborne Tab",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Arc tab reading AIRBORNE, worn above a unit's shoulder patch. It is part of the patch, not a personal badge.",
+      "facts": [
+        "How earned: Not earned by a person. You wear it only while assigned to a unit whose patch the Institute of Heraldry approved with the tab. Wearing it with any other patch is not allowed.",
+        "Criteria: Not earned by a person. You wear it only while assigned to a unit whose patch the Institute of Heraldry approved with the tab. Wearing it with any other patch is not allowed.",
+        "Established: 1942",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Airborne Tab",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "AR 670-1, 22-12 - https://ar670.com/guide/ar670-1-22-12-badges-authorized-for-wear-on-army-uniforms/",
+        "ALARACT 435/2011 - https://webarchive.library.unt.edu/web/20130223191106/https:/www.armyg1.army.mil/hr/uniform/docs/ALARACT_435-2011.pdf",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Airborne_Blue_and_White_Tab.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-presidential-service-identification-badge",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Presidential Service Identification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Design not described in the sources I read.",
+      "facts": [
+        "How earned: Armed forces member assigned to duty in the White House Office or to units under the Military Assistant to the President.",
+        "Criteria: Armed forces member assigned to duty in the White House Office or to units under the Military Assistant to the President.",
+        "Established: 1964-09-01",
+        "Source status: Unsourced - design/description"
+      ],
+      "remember": "Presidential Service Identification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Presidential Service Badge - https://en.wikipedia.org/wiki/Presidential_Service_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_-_Presidential_Service_Badge.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-vice-presidential-service-identification-badge",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Vice Presidential Service Identification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "White enameled disc with 27 gold rays, 1 15/16 inches wide.",
+      "facts": [
+        "How earned: Armed forces member assigned to duty with the Vice President. The Service Secretary awards it on the recommendation of the Military Assistant to the Vice President.",
+        "Criteria: Armed forces member assigned to duty with the Vice President. The Service Secretary awards it on the recommendation of the Military Assistant to the Vice President.",
+        "Established: 1976-07-19",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Vice Presidential Service Identification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "Executive Order 11926 - https://www.archives.gov/federal-register/codification/executive-order/11926.html",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_-_Vice_Presidential_Service_Badge.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-secretary-of-defense-identification-badge",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Secretary of Defense Identification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Design not described in the sources I read.",
+      "facts": [
+        "How earned: Service member permanently assigned to the Office of the Secretary of Defense who serves honorably. The permanent award can be taken back for dishonorable duty.",
+        "Criteria: Service member permanently assigned to the Office of the Secretary of Defense who serves honorably. The permanent award can be taken back for dishonorable duty.",
+        "Established: 1962-12-20",
+        "Source status: Unsourced - design/description"
+      ],
+      "remember": "Secretary of Defense Identification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DoDI 1348.35 - https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/134835p.pdf",
+        "Wikipedia: OSD Identification Badge - https://www.wikipedia.com/wiki/Secretary_of_Defense_Identification_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Office_of_the_Secretary_of_Defense_identification_badge.svg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-combat-service-identification-badge",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Combat Service Identification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Metal and enamel badge, 2 inches high, that looks like the unit's shoulder patch. Worn on the right side of the Army Service Uniform.",
+      "facts": [
+        "How earned: Shows service with a major Army formation. How it is earned was not stated in the source I read.",
+        "Criteria: Shows service with a major Army formation. How it is earned was not stated in the source I read.",
+        "Source status: Unsourced - how earned"
+      ],
+      "remember": "Combat Service Identification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Combat service identification badge - https://en.wikipedia.org/wiki/Combat_service_identification_badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_service_identification_badge_of_the_101st_Airborne_Division.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-drill-sergeant-identification-badge",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Drill Sergeant Identification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Badge with 13 stars for the original colonies. First issued 15 Jan 1958.",
+      "facts": [
+        "How earned: Finish the Drill Sergeant Course and be assigned as a drill sergeant to a training command. The Drill Sergeant School commandant authorizes permanent wear. While serving it is temporary until the tour is done.",
+        "Criteria: Finish the Drill Sergeant Course and be assigned as a drill sergeant to a training command. The Drill Sergeant School commandant authorizes permanent wear. While serving it is temporary until the tour is done.",
+        "Established: 1958-01-15",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Drill Sergeant Identification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578.112 - https://chanrobles.com/usa/uslaws/cfr/title32/32-3.1.1.6.27.0.15.112.php",
+        "Wikipedia: U.S. military instructor badges - https://en.wikipedia.org/wiki/U.S._military_instructor_badges",
+        "Army.mil: History of the Drill Sergeant - https://www.army.mil/drillsergeant/history.html",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/DrillInstructBadge.gif (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-u-s-army-recruiter-identification-badge",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "U.S. Army Recruiter Identification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver crest with an eagle over a flaming torch, in a green banner reading U.S. Army Recruiter. Gold and master versions exist.",
+      "facts": [
+        "How earned: Graduate the Army Recruiter Course or be assigned to Recruiting Command. Gold badge needs 2,400 production points. Master badge needs a series of tests.",
+        "Criteria: Graduate the Army Recruiter Course or be assigned to Recruiting Command. Gold badge needs 2,400 production points. Master badge needs a series of tests.",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "U.S. Army Recruiter Identification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Uniform Service Recruiter Badges (United States) - https://en.wikipedia.org/wiki/Uniform_Service_Recruiter_Badges_(United_States)",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Silver_Recruiter_Badge.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-master-gunner-identification-badge",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Master Gunner Identification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Laurel wreath around a sabre, musket, crossed cannons and a missile, with a black scroll at the base.",
+      "facts": [
+        "How earned: Graduate a Master Gunner course (nine are listed, including Abrams, Bradley, Stryker, Patriot and Field Artillery).",
+        "Criteria: Graduate a Master Gunner course (nine are listed, including Abrams, Bradley, Stryker, Patriot and Field Artillery).",
+        "Established: 2019-01-31",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Master Gunner Identification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Master Gunner Identification Badge - https://en.wikipedia.org/wiki/Master_Gunner_Identification_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Gunner_Identification_Badge.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-army-career-counselor-identification-badge",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Army Career Counselor Identification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Design not described in the sources I read.",
+      "facts": [
+        "How earned: Graduate the nine-week Army Career Counselor Course and serve as a career counselor (MOS 79S, 79T or 79V). It becomes permanent after a 12-month probation with satisfactory service. Retroactive to 1 Jan 1972.",
+        "Criteria: Graduate the nine-week Army Career Counselor Course and serve as a career counselor (MOS 79S, 79T or 79V). It becomes permanent after a 12-month probation with satisfactory service. Retroactive to 1 Jan 1972.",
+        "Established: 1972-01-01",
+        "Source status: Unsourced - design/description"
+      ],
+      "remember": "Army Career Counselor Identification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "Army.mil: Keeping the best in the 2nd CAB - https://www.army.mil/article/153046/Keeping_the_best_in_the_2nd_CAB",
+        "Wikipedia: Career Counselor Badge - https://en.wikipedia.org/wiki/Career_Counselor_Badge",
+        "32 CFR 578.114 - https://chanrobles.com/usa/uslaws/cfr/title32/32-3.1.1.6.27.0.15.114.php",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Career_Counselor_Badge.gif (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-army-national-guard-recruiting-and-retention-identification-badge-basic-senior-expert",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Army National Guard Recruiting and Retention Identification Badge (basic, senior, expert)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Minuteman in the center, ringed by the words ARMY NATIONAL GUARD RECRUITING AND RETENTION (design changed 12 May 2008). Three levels: Basic, Senior, Expert.",
+      "facts": [
+        "How earned: Worn by Army National Guard recruiting and retention personnel. Requirements for each level were not found. Sources disagree on which levels are permanent.",
+        "Criteria: Worn by Army National Guard recruiting and retention personnel. Requirements for each level were not found. Sources disagree on which levels are permanent.",
+        "Established: 2008-05-12",
+        "Source status: Unsourced - how earned"
+      ],
+      "remember": "Army National Guard Recruiting and Retention Identification Badge (basic, senior, expert)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "Wikipedia: United States recruiter badges - https://en.wikipedia.org/wiki/United_States_recruiter_badges",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/ArmyNationalGuardRecruiter.jpg (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-instructor-identification-badge-basic-senior-master",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Instructor Identification Badge (basic, senior, master)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Badge in three levels: Basic, Senior and Master.",
+      "facts": [
+        "How earned: Basic: meet the instructor rules in AR 614-200 and TRADOC Reg 600-21, and teach 80 hours as primary instructor. Senior: the Basic rules plus the small group instructor course and instructor workshop, and a board. Open to Soldiers in coded instructor or writer jobs.",
+        "Criteria: Basic: meet the instructor rules in AR 614-200 and TRADOC Reg 600-21, and teach 80 hours as primary instructor. Senior: the Basic rules plus the small group instructor course and instructor workshop, and a board. Open to Soldiers in coded instructor or writer jobs.",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Instructor Identification Badge (basic, senior, master)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "Wikipedia: U.S. military instructor badges - https://en.wikipedia.org/wiki/U.S._Military_Instructor_Badges",
+        "Army.mil: NCOA cadre awarded new badge - https://www.army.mil/article/142626/ncoa_cadre_awarded_new_badge_for_instructors",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Instructor_ID_Badge.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-retired-service-identification-badge",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Retired Service Identification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Gold and black badge, redesigned in 2015 with the Soldier for Life theme.",
+      "facts": [
+        "How earned: Retired Soldiers only. Worn only with the Army service or dress uniforms.",
+        "Criteria: Retired Soldiers only. Worn only with the Army service or dress uniforms.",
+        "Established: 2015",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Retired Service Identification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "RallyPoint: revised Retired Service ID badge - https://rallypoint.com/answers/new-revised-army-retired-service-identification-badge",
+        "DA PAM 670-1 ch. 22 - https://ar670.com/guide/da-pam-670-1-22-17-identification-badges/",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-mariner-badge-basic-senior-master",
+      "tab": "badges",
+      "group": "Id badge",
+      "name": "Mariner Badge (basic, senior, master)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "A ship's steering wheel on top of an anchor, in the Army 'Red Wing' design. Three levels: Basic, Senior and Master.",
+      "facts": [
+        "How earned: Basic: MOS 88K, 88L, 880A or 881A with at least one year on an Army vessel and required certifications. Senior: certified and licensed, at least five years on an Army vessel. Master: at least 10 years on an Army vessel and the required level of certification (the exact license is not named).",
+        "Criteria: Basic: MOS 88K, 88L, 880A or 881A with at least one year on an Army vessel and required certifications. Senior: certified and licensed, at least five years on an Army vessel. Master: at least 10 years on an Army vessel and the required level of certification (the exact license is not named).",
+        "Established: 2024-10",
+        "Source status: Unsourced - how earned"
+      ],
+      "remember": "Mariner Badge (basic, senior, master)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "Task & Purpose: Mariner badge design - https://taskandpurpose.com/news/army-mariner-badge-design.md",
+        "DVIDS: TCP Mariners earn badges - https://www.dvidshub.net/news/printable/565701",
+        "Soldier Systems: Mariner Badge - https://soldiersystems.net/2026/05/26/maritime-soldiers-earn-mariner-badge/trackback/",
+        "Defense News: Army unveils Mariner and Mountaineer badges - https://www.defensenews.com/news/your-army/2025/03/20/army-unveils-new-mariner-and-mountaineer-badges/",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/United_States_Army_Mariner_Badge%2C_basic_grade.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-marksman-qualification-badge",
+      "tab": "badges",
+      "group": "Marksmanship",
+      "name": "Marksman Qualification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Badge with clasps naming the weapon, up to three clasps.",
+      "facts": [
+        "How earned: Lowest of three qualification levels. Example, combat pistol course: 16 of 30 hits.",
+        "Criteria: Lowest of three qualification levels. Example, combat pistol course: 16 of 30 hits.",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Marksman Qualification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-sharpshooter-qualification-badge",
+      "tab": "badges",
+      "group": "Marksmanship",
+      "name": "Sharpshooter Qualification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Badge with clasps naming the weapon, up to three clasps.",
+      "facts": [
+        "How earned: Middle level. Example, combat pistol course: 21 of 30 hits.",
+        "Criteria: Middle level. Example, combat pistol course: 21 of 30 hits.",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Sharpshooter Qualification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-expert-qualification-badge",
+      "tab": "badges",
+      "group": "Marksmanship",
+      "name": "Expert Qualification Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Badge with clasps naming the weapon, up to three clasps.",
+      "facts": [
+        "How earned: Highest level. Example, combat pistol course: 26 of 30 hits.",
+        "Criteria: Highest level. Example, combat pistol course: 26 of 30 hits.",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Expert Qualification Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Expert_Marksmanship_Qualification_Badge-Generic.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-distinguished-international-shooter-badge",
+      "tab": "badges",
+      "group": "Marksmanship",
+      "name": "Distinguished International Shooter Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Gold brooch with a gold disk showing the Western Hemisphere in laurel.",
+      "facts": [
+        "How earned: 30 leg points from placing at international events such as the Olympics.",
+        "Criteria: 30 leg points from placing at international events such as the Olympics.",
+        "Established: 1962",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Distinguished International Shooter Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-distinguished-rifleman-badge",
+      "tab": "badges",
+      "group": "Marksmanship",
+      "name": "Distinguished Rifleman Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Brooch reading U.S. ARMY with a gold shield pendant showing a rifle target.",
+      "facts": [
+        "How earned: 30 leg points from top-10% placements in recorded competitions.",
+        "Criteria: 30 leg points from top-10% placements in recorded competitions.",
+        "Established: 1959",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Distinguished Rifleman Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Distinguished_Rifle_Badge.PNG (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-distinguished-pistol-shot-badge",
+      "tab": "badges",
+      "group": "Marksmanship",
+      "name": "Distinguished Pistol Shot Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Brooch reading U.S. ARMY with a gold shield pendant reading PISTOL SHOT.",
+      "facts": [
+        "How earned: 30 leg points from top-10% placements in recorded competitions.",
+        "Criteria: 30 leg points from top-10% placements in recorded competitions.",
+        "Established: 1903",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Distinguished Pistol Shot Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-national-trophy-match-badge",
+      "tab": "badges",
+      "group": "Marksmanship",
+      "name": "National Trophy Match Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Bronze pendant showing a warrior with four dogs on leashes.",
+      "facts": [
+        "How earned: Win the National Match Trophy or place in the top 15% of teams.",
+        "Criteria: Win the National Match Trophy or place in the top 15% of teams.",
+        "Established: 1903",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "National Trophy Match Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-interservice-competition-badge",
+      "tab": "badges",
+      "group": "Marksmanship",
+      "name": "Interservice Competition Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Pentagon-shaped pendant with the five service emblems around a shield.",
+      "facts": [
+        "How earned: Place in the top three of an interservice match: gold for first, silver for second, bronze for third.",
+        "Criteria: Place in the top three of an interservice match: gold for first, silver for second, bronze for third.",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Interservice Competition Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-excellence-in-competition-rifleman-badge",
+      "tab": "badges",
+      "group": "Marksmanship",
+      "name": "Excellence-in-Competition Rifleman Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Bronze or silver crossed-weapons medal on a U.S. ARMY brooch.",
+      "facts": [
+        "How earned: Bronze on the first leg points, silver at 20 leg points.",
+        "Criteria: Bronze on the first leg points, silver at 20 leg points.",
+        "Established: 1958",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Excellence-in-Competition Rifleman Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_EIC_Badges.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-excellence-in-competition-pistol-shot-badge",
+      "tab": "badges",
+      "group": "Marksmanship",
+      "name": "Excellence-in-Competition Pistol Shot Badge",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Bronze or silver crossed-weapons medal on a U.S. ARMY brooch.",
+      "facts": [
+        "How earned: Bronze on the first leg points, silver at 20 leg points.",
+        "Criteria: Bronze on the first leg points, silver at 20 leg points.",
+        "Established: 1958",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Excellence-in-Competition Pistol Shot Badge",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Excellence-in-Competition_Pistol_Badge.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-parachutist-badge-with-combat-jump-devices-master",
+      "tab": "badges",
+      "group": "Special skill badge",
+      "name": "Parachutist Badge with Combat Jump Devices (master)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Parachutist badge with combat jump stars: 1 jump = one bronze star on the shroud lines; 2 = one on each wing; 3 = both wings plus shroud lines; 4 = two on each wing; 5 or more = one large gold star.",
+      "facts": [
+        "How earned: Make a combat jump. Stars are added per jump.",
+        "Criteria: Make a combat jump. Stars are added per jump.",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "Parachutist Badge with Combat Jump Devices (master)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Parachutist Badge (United States) - https://en.wikipedia.org/wiki/Parachutist_Badge_(United_States)",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Parachutist_Badges_with_Combat_Jump_Devices.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "b-military-free-fall-badge-with-combat-jump-devices-master",
+      "tab": "badges",
+      "group": "Special skill badge",
+      "name": "Military Free Fall Badge with Combat Jump Devices (master) (MFF)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Master free fall badge with combat jump stars.",
+      "facts": [
+        "How earned: Make combat free fall jumps. Stars are added per jump.",
+        "Criteria: Make combat free fall jumps. Stars are added per jump.",
+        "Source status: Sourced and confirmed"
+      ],
+      "remember": "MFF",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
+        "army.mil Uniforms page (badge list) - https://www.army.mil/uniforms/",
+        "Wikipedia: Military Freefall Parachutist Badge - https://en.wikipedia.org/wiki/Military_Freefall_Parachutist_Badge",
+        "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Military_Freefall_Parachutist_Badges_with_Combat_Jump_Devices.png (picture fetched at build time, not bundled yet)",
+        "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
+      ]
+    },
+    {
+      "id": "m-aerial-achievement-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Aerial Achievement Medal (AAM)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Sustained meritorious achievement in aerial flight.",
+      "facts": [
+        "Criteria: Sustained meritorious achievement in aerial flight.",
+        "Established: 1988-02-03",
+        "Authority: Secretary of the Air Force"
+      ],
+      "remember": "AAM",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Aerial_Achievement_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/21-aerial-achievement-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-air-force-achievement-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Air Force Achievement Medal (ASAM)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Meritorious service or achievement below Commendation Medal level.",
+      "facts": [
+        "Criteria: Meritorious service or achievement below Commendation Medal level.",
+        "Established: 1980",
+        "Authority: Air Force (family page)"
+      ],
+      "remember": "ASAM",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Air_and_Space_Achievement_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/30-air-force-achievement-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-air-force-combat-action-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Air Force Combat Action Medal (AFCAM)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Active participation in ground or air combat; retroactive to 2001-09-11; renamed Combat Action Medal 2020-11-16.",
+      "facts": [
+        "Criteria: Active participation in ground or air combat; retroactive to 2001-09-11; renamed Combat Action Medal 2020-11-16.",
+        "Established: 2007-03-15",
+        "Authority: Secretary of the Air Force"
+      ],
+      "remember": "AFCAM",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Combat_Action_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/33-air-force-combat-action-ribbon.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-air-force-combat-readiness-medal",
+      "tab": "medals",
+      "group": "Service ribbons",
+      "name": "Air Force Combat Readiness Medal (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Sustained individual combat mission readiness.",
+      "facts": [
+        "Criteria: Sustained individual combat mission readiness.",
+        "Established: 1964",
+        "Authority: Air Force"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-4.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Combat_Readiness_Medal",
+        "Wikimedia Commons (US government ribbon art, public domain where marked) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_Readiness_Medal_ribbon.svg (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-air-force-commendation-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Air Force Commendation Medal (ASCOM)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Heroism, meritorious achievement or meritorious service.",
+      "facts": [
+        "Criteria: Heroism, meritorious achievement or meritorious service.",
+        "Established: 1958",
+        "Authority: Air Force (family page: Navy/CG 1943, Army 1945, Joint 1963)"
+      ],
+      "remember": "ASCOM",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Air_and_Space_Commendation_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/25-air-force-commendation-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-air-force-cross",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Air Force Cross (AFC)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Extraordinary heroism in combat with an armed enemy, below Medal of Honor level.",
+      "facts": [
+        "Criteria: Extraordinary heroism in combat with an armed enemy, below Medal of Honor level.",
+        "Established: 1960",
+        "Authority: Public Law 86-593"
+      ],
+      "remember": "AFC",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Air_Force_Cross_(United_States)",
+        "Picture: armywriter.com - https://www.armywriter.com/4-air-force-cross.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-air-force-gallant-unit-award",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Air Force Gallant Unit Award (GUC)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Extraordinary heroism in armed combat on or after 2001-09-11, Silver Star level.",
+      "facts": [
+        "Criteria: Extraordinary heroism in armed combat on or after 2001-09-11, Silver Star level.",
+        "Established: 2004-03",
+        "Authority: Department of the Air Force"
+      ],
+      "remember": "GUC",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Air_Force_Gallant_Unit_Citation",
+        "Picture: armywriter.com - https://www.armywriter.com/air-force-gallant-unit-citation.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-air-force-meritorious-unit-award",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Air Force Meritorious Unit Award (MUA)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Exceptionally meritorious conduct in direct combat support for 90+ continuous days after 2001-09-11.",
+      "facts": [
+        "Criteria: Exceptionally meritorious conduct in direct combat support for 90+ continuous days after 2001-09-11.",
+        "Established: 2004-03",
+        "Authority: Secretary of the Air Force"
+      ],
+      "remember": "MUA",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Air_Force_Meritorious_Unit_Award",
+        "Picture: armywriter.com - https://www.armywriter.com/air-force-meritorious-unit-award.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-air-force-organizational-excellence-award",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Air Force Organizational Excellence Award (ASOEA)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Unique unnumbered organizations doing work normally done by numbered wings, groups or squadrons.",
+      "facts": [
+        "Criteria: Unique unnumbered organizations doing work normally done by numbered wings, groups or squadrons.",
+        "Established: 1969-08-26",
+        "Authority: Secretary of the Air Force"
+      ],
+      "remember": "ASOEA",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Air_Force_Organizational_Excellence_Award",
+        "Picture: armywriter.com - https://www.armywriter.com/air-force-organizational-excellence-award.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-air-force-outstanding-unit-award",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Air Force Outstanding Unit Award (ASOUA)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Exceptional service or achievement by Air Force, Reserve and Guard units.",
+      "facts": [
+        "Criteria: Exceptional service or achievement by Air Force, Reserve and Guard units.",
+        "Established: 1954",
+        "Authority: Air Force (renamed 2020)"
+      ],
+      "remember": "ASOUA",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Air_Force_Outstanding_Unit_Award",
+        "Picture: armywriter.com - https://www.armywriter.com/air-force-outstanding-unit-award.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-airman-s-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Airman's Medal (AmnM)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Heroism with voluntary risk of life not involving combat.",
+      "facts": [
+        "Criteria: Heroism with voluntary risk of life not involving combat.",
+        "Established: 1960",
+        "Authority: 10 U.S. Code 8750"
+      ],
+      "remember": "AmnM",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Airman%27s_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/14-airmans-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-army-achievement-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Army Achievement Medal (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Meritorious service or achievement below Army Commendation Medal level, in non-combat areas, after 1981-08-01.",
+      "facts": [
+        "Criteria: Meritorious service or achievement below Army Commendation Medal level, in non-combat areas, after 1981-08-01.",
+        "Established: 1981-04-10",
+        "Authority: Secretary of the Army"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "US Army Service, Campaign Medals and Foreign Awards Information (veteranmedals.army.mil) - https://veteranmedals.army.mil/home/us-army-medals-award-badges-ribbon-and-attachments-information/us-army-service-campaign-medals-and-foreign-awards-information",
+        "Picture: armywriter.com - https://www.armywriter.com/28-army-achievement-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-army-meritorious-unit-commendation",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Army Meritorious Unit Commendation (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Units with exceptionally meritorious service of at least six continuous months in military operations.",
+      "facts": [
+        "Criteria: Units with exceptionally meritorious service of at least six continuous months in military operations.",
+        "Established: 1947-05-16",
+        "Authority: AR 260-15 (another source says 1944)"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "US Army Service, Campaign Medals and Foreign Awards Information (veteranmedals.army.mil) - https://veteranmedals.army.mil/home/us-army-medals-award-badges-ribbon-and-attachments-information/us-army-service-campaign-medals-and-foreign-awards-information",
+        "Picture: armywriter.com - https://www.armywriter.com/army-meritorious-unit-commendation.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-army-valorous-unit-award",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Army Valorous Unit Award (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Units showing extraordinary heroism against an armed enemy, Silver Star level.",
+      "facts": [
+        "Criteria: Units showing extraordinary heroism against an armed enemy, Silver Star level.",
+        "Established: 1966-01-12",
+        "Authority: Chief of Staff, Army approval (eligibility from 1963-08-03)"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "US Army Service, Campaign Medals and Foreign Awards Information (veteranmedals.army.mil) - https://veteranmedals.army.mil/home/us-army-medals-award-badges-ribbon-and-attachments-information/us-army-service-campaign-medals-and-foreign-awards-information",
+        "Picture: armywriter.com - https://www.armywriter.com/valorous-unit-award.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-coast-guard-achievement-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Coast Guard Achievement Medal (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Meritorious service or achievement below Commendation Medal level.",
+      "facts": [
+        "Criteria: Meritorious service or achievement below Commendation Medal level.",
+        "Established: 1963",
+        "Authority: Coast Guard (family page)"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Coast_Guard_Achievement_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/31-coast-guard-achievement-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-coast-guard-commendation-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Coast Guard Commendation Medal (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Heroism, meritorious achievement or meritorious service.",
+      "facts": [
+        "Criteria: Heroism, meritorious achievement or meritorious service.",
+        "Established: 1943",
+        "Authority: Coast Guard (family page)"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Air_and_Space_Commendation_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/26-coast-guard-commendation-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-coast-guard-cross",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Coast Guard Cross (CGC)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Extraordinary heroism, not meeting Medal of Honor level, in action against an enemy.",
+      "facts": [
+        "Criteria: Extraordinary heroism, not meeting Medal of Honor level, in action against an enemy.",
+        "Established: 2010",
+        "Authority: Public Law 111-281, 2010-10-15"
+      ],
+      "remember": "CGC",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Coast_Guard_Cross",
+        "Picture: armywriter.com - https://www.armywriter.com/5-coast-guard-cross.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-coast-guard-e-ribbon",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Coast Guard \"E\" Ribbon (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Officers and crew of a cutter that earns the Operational Excellence Award in annual training.",
+      "facts": [
+        "Criteria: Officers and crew of a cutter that earns the Operational Excellence Award in annual training.",
+        "Established: 1990-09",
+        "Authority: Coast Guard"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Coast_Guard_%22E%22_Ribbon",
+        "Picture: armywriter.com - https://www.armywriter.com/coast-guard-e-ribbon.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-coast-guard-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Coast Guard Medal (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Voluntary heroism not involving combat, in great personal danger.",
+      "facts": [
+        "Criteria: Voluntary heroism not involving combat, in great personal danger.",
+        "Established: 1949",
+        "Authority: 14 U.S.C. 2739"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Coast_Guard_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/15-coast-guard-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-coast-guard-meritorious-team-commendation",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Coast Guard Meritorious Team Commendation (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Lower-echelon Coast Guard teams with exceptional actions that would warrant a Commandant's Letter of Commendation.",
+      "facts": [
+        "Criteria: Lower-echelon Coast Guard teams with exceptional actions that would warrant a Commandant's Letter of Commendation.",
+        "Established: 1993-12-22",
+        "Authority: Coast Guard"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Meritorious_Team_Commendation",
+        "Picture: armywriter.com - https://www.armywriter.com/coast-guard-meritorious-team-commendation.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-coast-guard-meritorious-unit-commendation",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Coast Guard Meritorious Unit Commendation (MUC)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Valorous or meritorious unit achievement or service, combat or non-combat.",
+      "facts": [
+        "Criteria: Valorous or meritorious unit achievement or service, combat or non-combat.",
+        "Established: 1973-11",
+        "Authority: Commandant of the Coast Guard"
+      ],
+      "remember": "MUC",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Meritorious_Unit_Commendation",
+        "Picture: armywriter.com - https://www.armywriter.com/coast-guard-meritorious-unit-commendation.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-coast-guard-special-operations-service-ribbon",
+      "tab": "medals",
+      "group": "Service ribbons",
+      "name": "Coast Guard Special Operations Service Ribbon (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Non-combat meritorious service in special Coast Guard operations.",
+      "facts": [
+        "Criteria: Non-combat meritorious service in special Coast Guard operations.",
+        "Established: 1987",
+        "Authority: Commandant of the Coast Guard"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-4.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Coast_Guard_Special_Operations_Service_Ribbon",
+        "Wikimedia Commons (US government ribbon art, public domain where marked) - https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Coast_Guard_Special_Operations_Service_Ribbon.svg (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-coast-unit-commendation",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Coast Unit Commendation (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Valorous or extremely meritorious non-combat service supporting Coast Guard operations.",
+      "facts": [
+        "Criteria: Valorous or extremely meritorious non-combat service supporting Coast Guard operations.",
+        "Established: 1963",
+        "Authority: Coast Guard (listed on the armywriter list as Coast Unit Commendation; picture is the Coast Guard Unit Commendation)"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Coast_Guard_Unit_Commendation",
+        "Picture: armywriter.com - https://www.armywriter.com/coast-guard-unit-commendation.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-combat-action-ribbon-navy-marine-corps-and-coast-guard",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Combat Action Ribbon (Navy, Marine Corps and Coast Guard) (CAR)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Active participation in ground or surface combat under enemy fire.",
+      "facts": [
+        "Criteria: Active participation in ground or surface combat under enemy fire.",
+        "Established: 1969",
+        "Authority: Secretary of the Navy notice 1969-02-17; Coast Guard version 2008-07-16"
+      ],
+      "remember": "CAR",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Combat_Action_Ribbon",
+        "Picture: armywriter.com - https://www.armywriter.com/32-combat-action-ribbon-navy-marines.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-good-conduct-medal",
+      "tab": "medals",
+      "group": "Service ribbons",
+      "name": "Good Conduct Medal (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Exemplary conduct, efficiency and fidelity over qualifying enlisted service periods.",
+      "facts": [
+        "Criteria: Exemplary conduct, efficiency and fidelity over qualifying enlisted service periods.",
+        "Established: 1941-06-28",
+        "Authority: EO 8809"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-4.htm",
+        "US Army Service, Campaign Medals and Foreign Awards Information (veteranmedals.army.mil) - https://veteranmedals.army.mil/home/us-army-medals-award-badges-ribbon-and-attachments-information/us-army-service-campaign-medals-and-foreign-awards-information",
+        "Wikimedia Commons (US government ribbon art, public domain where marked) - https://commons.wikimedia.org/wiki/Special:FilePath/Army_Good_Conduct_Medal_ribbon.svg (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-joint-meritorious-unit-award",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Joint Meritorious Unit Award (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Joint activities with exceptionally meritorious achievement or service in joint missions after 1979-01-23.",
+      "facts": [
+        "Criteria: Joint activities with exceptionally meritorious achievement or service in joint missions after 1979-01-23.",
+        "Established: 1982-07-22",
+        "Authority: DoD Directive 1348.27 (another source: authorized 1981-06-10 as DoD Meritorious Unit Award)"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "US Army Service, Campaign Medals and Foreign Awards Information (veteranmedals.army.mil) - https://veteranmedals.army.mil/home/us-army-medals-award-badges-ribbon-and-attachments-information/us-army-service-campaign-medals-and-foreign-awards-information",
+        "Picture: armywriter.com - https://www.armywriter.com/joint-meritorious-unit-citation.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-korean-defense-service-medal",
+      "tab": "medals",
+      "group": "Service ribbons",
+      "name": "Korean Defense Service Medal (KDSM)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Assignment to units in Korea for 30 consecutive or 60 nonconsecutive days.",
+      "facts": [
+        "Criteria: Assignment to units in Korea for 30 consecutive or 60 nonconsecutive days.",
+        "Authority: Section 543, 2003 NDAA (Public Law 107-314)"
+      ],
+      "remember": "KDSM",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-4.htm",
+        "US Army Service, Campaign Medals and Foreign Awards Information (veteranmedals.army.mil) - https://veteranmedals.army.mil/home/us-army-medals-award-badges-ribbon-and-attachments-information/us-army-service-campaign-medals-and-foreign-awards-information",
+        "Wikimedia Commons (US government ribbon art, public domain where marked) - https://commons.wikimedia.org/wiki/Special:FilePath/Korea_Defense_Service_Medal_ribbon.svg (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-medal-for-humane-action",
+      "tab": "medals",
+      "group": "Service ribbons",
+      "name": "Medal for Humane Action (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "120 consecutive days' service in or supporting the Berlin Airlift, 1948-06-26 to 1949-09-30.",
+      "facts": [
+        "Criteria: 120 consecutive days' service in or supporting the Berlin Airlift, 1948-06-26 to 1949-09-30.",
+        "Established: 1949-07-20",
+        "Authority: Public Law 178, 81st Congress"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-4.htm",
+        "US Army Service, Campaign Medals and Foreign Awards Information (veteranmedals.army.mil) - https://veteranmedals.army.mil/home/us-army-medals-award-badges-ribbon-and-attachments-information/us-army-service-campaign-medals-and-foreign-awards-information",
+        "Wikimedia Commons (US government ribbon art, public domain where marked) - https://commons.wikimedia.org/wiki/Special:FilePath/Medal_for_Humane_Action_ribbon.svg (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-navy-achievement-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Navy Achievement Medal (NAM)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Meritorious service or achievement below Commendation Medal level.",
+      "facts": [
+        "Criteria: Meritorious service or achievement below Commendation Medal level.",
+        "Established: 1961",
+        "Authority: Navy (family page)"
+      ],
+      "remember": "NAM",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Navy_and_Marine_Corps_Achievement_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/29-navy-achievement-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-navy-and-marine-corps-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Navy and Marine Corps Medal (NM)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Heroism not involving actual conflict with an enemy.",
+      "facts": [
+        "Criteria: Heroism not involving actual conflict with an enemy.",
+        "Established: 1942",
+        "Authority: Act of Congress, 1942-08-07"
+      ],
+      "remember": "NM",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Navy_and_Marine_Corps_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/13-navy-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-navy-commendation-medal",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Navy Commendation Medal (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Heroism, meritorious achievement or meritorious service.",
+      "facts": [
+        "Criteria: Heroism, meritorious achievement or meritorious service.",
+        "Established: 1943",
+        "Authority: Navy (family page)"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Air_and_Space_Commendation_Medal",
+        "Picture: armywriter.com - https://www.armywriter.com/24-navy-commendation-medal.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-navy-cross-x",
+      "tab": "medals",
+      "group": "Decorations",
+      "name": "Navy Cross (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Extraordinary heroism in combat with an armed enemy force (sailors and Marines).",
+      "facts": [
+        "Criteria: Extraordinary heroism in combat with an armed enemy force (sailors and Marines).",
+        "Established: 1919",
+        "Authority: Act of Congress (PL 65-253), 1919-02-04"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-1.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Navy_Cross",
+        "Picture: armywriter.com - https://www.armywriter.com/3-navy-cross.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-navy-e-ribbon",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Navy \"E\" Ribbon (Battle E)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Unit readiness for wartime tasks, judged over a year (Battle Effectiveness Award).",
+      "facts": [
+        "Criteria: Unit readiness for wartime tasks, judged over a year (Battle Effectiveness Award).",
+        "Authority: Not stated on source page"
+      ],
+      "remember": "Battle E",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Battle_Effectiveness_Award",
+        "Picture: armywriter.com - https://www.armywriter.com/navy-e-ribbon.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-navy-meritorious-unit-commendation",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Navy Meritorious Unit Commendation (MUC)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Valorous or meritorious achievement or service, combat or non-combat, short of Navy Unit Commendation.",
+      "facts": [
+        "Criteria: Valorous or meritorious achievement or service, combat or non-combat, short of Navy Unit Commendation.",
+        "Established: 1967-07-17",
+        "Authority: SECNAV Notice 1650"
+      ],
+      "remember": "MUC",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Meritorious_Unit_Commendation",
+        "Picture: armywriter.com - https://www.armywriter.com/navy-meritorious-unit-commendation.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-navy-sea-service-deployment-ribbon",
+      "tab": "medals",
+      "group": "Service ribbons",
+      "name": "Navy Sea Service Deployment Ribbon (SSDR)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Duty aboard Navy ships at sea or forward deployment.",
+      "facts": [
+        "Criteria: Duty aboard Navy ships at sea or forward deployment.",
+        "Established: 1980-05",
+        "Authority: Navy"
+      ],
+      "remember": "SSDR",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-4.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Sea_Service_Deployment_Ribbon",
+        "Wikimedia Commons (US government ribbon art, public domain where marked) - https://commons.wikimedia.org/wiki/Special:FilePath/Navy_and_Marine_Corps_Sea_Service_Deployment_Ribbon.svg (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-navy-unit-commendation",
+      "tab": "medals",
+      "group": "Unit awards",
+      "name": "Navy Unit Commendation (NUC)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Outstanding heroism against the enemy short of PUC level, or extremely meritorious non-combat service.",
+      "facts": [
+        "Criteria: Outstanding heroism against the enemy short of PUC level, or extremely meritorious non-combat service.",
+        "Established: 1944-12-18",
+        "Authority: SECNAV James Forrestal"
+      ],
+      "remember": "NUC",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-2.htm",
+        "Wikipedia (CC BY-SA, paraphrased) - https://en.wikipedia.org/wiki/Navy_Unit_Commendation",
+        "Picture: armywriter.com - https://www.armywriter.com/navy-unit-commendation.png (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-nco-professional-development-ribbon",
+      "tab": "medals",
+      "group": "Service ribbons",
+      "name": "NCO Professional Development Ribbon (Not verified)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Completion of designated NCO professional development courses; numerals mark higher levels.",
+      "facts": [
+        "Criteria: Completion of designated NCO professional development courses; numerals mark higher levels.",
+        "Established: 1981-04-10",
+        "Authority: Secretary of the Army"
+      ],
+      "remember": "Not verified",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "DA PAM 670-1 para 22-5 order of precedence (armywriter.com mirror) - https://www.armywriter.com/order-of-precedence-4.htm",
+        "US Army Service, Campaign Medals and Foreign Awards Information (veteranmedals.army.mil) - https://veteranmedals.army.mil/home/us-army-medals-award-badges-ribbon-and-attachments-information/us-army-service-campaign-medals-and-foreign-awards-information",
+        "Wikimedia Commons (US government ribbon art, public domain where marked) - https://commons.wikimedia.org/wiki/Special:FilePath/Non-Commissioned_Officer_Professional_Development_Ribbon.svg (picture fetched at build time, not bundled yet)",
+        "Check against AR 600-8-22 (2024) before release"
+      ]
+    },
+    {
+      "id": "m-dev-arrowhead-device",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Arrowhead Device (Arrowhead)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Bronze arrowhead, 1/4 inch. Marks an assault landing (parachute, helicopter, glider or amphibious) with an organized force on a tactical mission. One per ribbon.",
+      "facts": [
+        "Worn on: Asiatic-Pacific, European-African-Middle Eastern, Korean Service, Vietnam Service, Armed Forces Expeditionary and Global War on Terrorism Expeditionary ribbons."
+      ],
+      "remember": "Arrowhead Device",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)",
+        "Picture: Wikimedia Commons (US military award graphic, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Arrowhead_device.svg (picture fetched at build time, not bundled yet)"
+      ]
+    },
+    {
+      "id": "m-dev-bronze-oak-leaf-cluster",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Bronze Oak Leaf Cluster (OLC)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Bronze twig of four oak leaves with three acorns. One bronze cluster = one additional award (second and later awards). Max four per ribbon.",
+      "facts": [
+        "Worn on: Army decorations other than the Air Medal, the Army Reserve Components Achievement Medal and unit awards."
+      ],
+      "remember": "Bronze Oak Leaf Cluster",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)",
+        "Picture: Wikimedia Commons (US military award graphic, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Oak_leaf_cluster%2C_bronze.svg (picture fetched at build time, not bundled yet)"
+      ]
+    },
+    {
+      "id": "m-dev-silver-oak-leaf-cluster",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Silver Oak Leaf Cluster (SOLC)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver oak leaf twig. One silver cluster replaces five bronze clusters. Extra clusters go on a second ribbon worn after the first.",
+      "facts": [
+        "Worn on: Same awards as the bronze oak leaf cluster."
+      ],
+      "remember": "Silver Oak Leaf Cluster",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)",
+        "Picture: Wikimedia Commons (US military award graphic, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Oakleaf-silver.svg (picture fetched at build time, not bundled yet)"
+      ]
+    },
+    {
+      "id": "m-dev-silver-service-star-campaign-star",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Silver Service Star (Campaign Star) (SSS)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver five-pointed star, 3/16 inch. One silver star = five bronze stars.",
+      "facts": [
+        "Worn on: Same awards as the bronze service star."
+      ],
+      "remember": "Silver Service Star (Campaign Star)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)",
+        "Picture: Wikimedia Commons (US military award graphic, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Ribbonstar-silver.svg (picture fetched at build time, not bundled yet)"
+      ]
+    },
+    {
+      "id": "m-dev-hourglass-device-bronze-10-years",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Hourglass Device, Bronze (10 years) (HG)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Bronze hourglass. Marks the first 10-year period of Reserve service.",
+      "facts": [
+        "Worn on: Armed Forces Reserve Medal."
+      ],
+      "remember": "Hourglass Device, Bronze (10 years)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)",
+        "Picture: Wikimedia Commons (US military award graphic, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Hourglass_device_bronze.gif (picture fetched at build time, not bundled yet)"
+      ]
+    },
+    {
+      "id": "m-dev-hourglass-device-silver-20-years",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Hourglass Device, Silver (20 years) (HG)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Silver hourglass. Marks the second 10-year period (20 years).",
+      "facts": [
+        "Worn on: Armed Forces Reserve Medal."
+      ],
+      "remember": "Hourglass Device, Silver (20 years)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)",
+        "Picture: Wikimedia Commons (US military award graphic, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Hourglass_Device_Silver.svg (picture fetched at build time, not bundled yet)"
+      ]
+    },
+    {
+      "id": "m-dev-hourglass-device-gold-30-years",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Hourglass Device, Gold (30 years) (HG)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Gold hourglass. Marks the third 10-year period (30 years); gold followed by bronze marks 40 years.",
+      "facts": [
+        "Worn on: Armed Forces Reserve Medal."
+      ],
+      "remember": "Hourglass Device, Gold (30 years)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)",
+        "Picture: Wikimedia Commons (US military award graphic, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Hourglass_Device_Gold.svg (picture fetched at build time, not bundled yet)"
+      ]
+    },
+    {
+      "id": "m-dev-numeral-device",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Numeral Device (#)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Arabic numeral, 3/16 inch. A numeral 2 or higher replaces a ribbon repeat; it shows the number of awards. On the NCO Professional Development Ribbon it shows the highest course level completed.",
+      "facts": [
+        "Worn on: Overseas Service Ribbon, Army Reserve Components Overseas Training Ribbon, NCO Professional Development Ribbon, Multinational Force and Observers Medal, Air Medal; also the Armed Forces Reserve Medal for mobilizations."
+      ],
+      "remember": "Numeral Device",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)"
+      ]
+    },
+    {
+      "id": "m-dev-good-conduct-clasp-loops",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Good Conduct Clasp (Loops) (GCL)",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Bronze, silver or gold bar, 1/8 by 1 3/8 inches, with loops for each 3-year period of service (bronze, silver or gold by total).",
+      "facts": [
+        "Worn on: Army Good Conduct Medal."
+      ],
+      "remember": "Good Conduct Clasp (Loops)",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)",
+        "Picture: Wikimedia Commons (US military award graphic, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Subsequent-Award-Loop-Clasp.png (picture fetched at build time, not bundled yet)"
+      ]
+    },
+    {
+      "id": "m-dev-army-of-occupation-clasp",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Army of Occupation Clasp",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Bronze bar, 1/8 by 1 1/2 inches, reading Germany or Japan. Medal only (no ribbon device).",
+      "facts": [
+        "Worn on: Army of Occupation Medal.",
+        "Kept for later, when the historical era is built. Hidden from the current list."
+      ],
+      "remember": "Army of Occupation Clasp",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)"
+      ]
+    },
+    {
+      "id": "m-dev-wintered-over-clasp",
+      "tab": "medals",
+      "group": "Devices",
+      "name": "Wintered Over Clasp",
+      "branches": [
+        "Army"
+      ],
+      "eras": [
+        "modern"
+      ],
+      "summary": "Bar reading Wintered Over. Bronze for the first winter, gold for the second, silver for the third.",
+      "facts": [
+        "Worn on: Antarctica Service Medal."
+      ],
+      "remember": "Wintered Over Clasp",
+      "swatches": [],
+      "variants": [],
+      "attachments": [],
+      "proof": "unverified",
+      "sources": [
+        "32 CFR 578 (2008 edition, via govinfo.gov); confirm against AR 600-8-22 (19 Jan 2024)",
+        "Picture: Wikimedia Commons (US military award graphic, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Antarctica_Service_Medal_ribbon.jpg (picture fetched at build time, not bundled yet)"
+      ]
     }
   ]
 }

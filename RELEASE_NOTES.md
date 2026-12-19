@@ -1,3 +1,8 @@
+## 0.23.0
+- Army: added 37 ribbons and unit awards, 11 ribbon devices and 55 badges (combat badge award levels, master badges, parachutist, ID and marksmanship badges). Each badge says how it is earned and is marked Sourced and confirmed or Unsourced.
+- New entries are marked Unverified until checked against AR 600-8-22 (2024). Their pictures are not bundled yet.
+- Still offline and private.
+
 ## 0.22.7
 - Security: the app can never gain internet permission from a library, and a stray build file was removed from the repo. No change to what you see. Still offline and private.
 
