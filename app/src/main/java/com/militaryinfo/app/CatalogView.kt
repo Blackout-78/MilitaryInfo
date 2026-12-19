@@ -1,18 +1,24 @@
 package com.militaryinfo.app
 
+import android.app.Dialog
 import android.content.Context
 import android.graphics.Color
 import android.graphics.drawable.ColorDrawable
 import android.text.Editable
+import android.text.TextUtils
 import android.text.TextWatcher
 import android.util.TypedValue
+import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
+import android.view.Window
 import android.view.inputmethod.EditorInfo
 import android.widget.BaseAdapter
 import android.widget.EditText
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ListView
+import android.widget.TextView
 
 class CatalogView(
     context: Context,
@@ -36,6 +42,7 @@ class CatalogView(
 
     private val list = ListView(context)
     private val empty = context.label(emptyMessage, 14f, Night.muted)
+    private val filterButton = context.label("Filter", 14f, Night.accent, medium = true)
 
     private val adapter = object : BaseAdapter() {
         override fun getCount(): Int = shown.size
@@ -43,7 +50,7 @@ class CatalogView(
         override fun getItemId(position: Int): Long = position.toLong()
         override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
             val row = (convertView as? EntryRow) ?: EntryRow(parent.context)
-            row.bind(shown[position])
+            row.bind(shown[position], !fixedBranch)
             return row
         }
     }
@@ -55,42 +62,16 @@ class CatalogView(
         val head = context.label("\u2039  $title", 22f, medium = true)
         head.setOnClickListener { onBack() }
         addView(head, lp().margins(side, context.dp(8), side, context.dp(10)))
-        addView(searchField(), lp().margins(side, 0, side, context.dp(10)))
 
-        if (!fixedBranch) {
-            val branchOptions = listOf<Pair<String?, String>>(null to "All") +
-                Branches.all.map { it to Branches.short(it) }
-            addView(
-                ChipRow(context, branchOptions) { branch = it; refresh() }.view,
-                lp().margins(side, 0, 0, context.dp(8))
-            )
-        }
-
-        val eraOptions = listOf<Pair<String?, String>>(null to "Any era") +
-            Eras.all.map { it.first to it.second }
-        addView(
-            ChipRow(context, eraOptions) { era = it; refresh() }.view,
-            lp().margins(side, 0, 0, context.dp(8))
-        )
-
-        val groups = all.map { it.group }.distinct()
-        if (groups.size > 1) {
-            val groupOptions = listOf<Pair<String?, String>>(null to "All types") + groups.map { it to it }
-            addView(
-                ChipRow(context, groupOptions) { group = it; refresh() }.view,
-                lp().margins(side, 0, 0, context.dp(8))
-            )
-        }
-
-        if (isRanks) {
-            val genderOptions = listOf<Pair<String?, String>>(
-                null to "Male and female", "male" to "Male", "female" to "Female"
-            )
-            addView(
-                ChipRow(context, genderOptions) { gender = it; refresh() }.view,
-                lp().margins(side, 0, 0, context.dp(8))
-            )
-        }
+        val bar = LinearLayout(context).apply { orientation = HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+        bar.addView(searchField(), lp(0, WRAP, 1f))
+        filterButton.gravity = Gravity.CENTER
+        filterButton.minHeight = context.dp(44)
+        filterButton.setPadding(context.dp(16), context.dp(8), context.dp(16), context.dp(8))
+        filterButton.setOnClickListener { openFilter() }
+        bar.addView(filterButton, lp(WRAP, WRAP).margins(l = context.dp(8)))
+        addView(bar, lp().margins(side, 0, side, context.dp(10)))
+        styleFilterButton()
 
         list.apply {
             divider = null
@@ -106,6 +87,71 @@ class CatalogView(
         addView(empty, lp().margins(side, context.dp(16), side, 0))
         list.emptyView = empty
         refresh()
+    }
+
+    private fun filtersActive(): Boolean =
+        branch != null || era != null || group != null || gender != null
+
+    private fun styleFilterButton() {
+        filterButton.background = context.box(Night.charcoal, if (filtersActive()) Night.accent else Night.border, 10)
+    }
+
+    private fun openFilter() {
+        val c = context
+        val d = Dialog(c)
+        d.requestWindowFeature(Window.FEATURE_NO_TITLE)
+        val col = LinearLayout(c).apply {
+            orientation = VERTICAL
+            background = c.box(Night.charcoal, Night.accent, 16)
+            setPadding(c.dp(16), c.dp(16), c.dp(16), c.dp(16))
+        }
+        col.addView(c.label("Filter", 17f, medium = true))
+
+        fun section(name: String, options: List<Pair<String?, String>>, current: String?, set: (String?) -> Unit) {
+            col.addView(c.label(name, 12f, Night.muted), lp().margins(t = c.dp(12), b = c.dp(6)))
+            col.addView(ChipRow(c, options, current) { set(it); refresh() }.view, lp())
+        }
+
+        if (!fixedBranch) {
+            section("Branch", listOf<Pair<String?, String>>(null to "All") + Branches.all.map { it to Branches.short(it) }, branch) { branch = it }
+        }
+        section("Era", listOf<Pair<String?, String>>(null to "Any") + Eras.all.map { it.first to it.second }, era) { era = it }
+        val groups = all.map { it.group }.distinct()
+        if (groups.size > 1) {
+            section("Type", listOf<Pair<String?, String>>(null to "All") + groups.map { it to it }, group) { group = it }
+        }
+        if (isRanks) {
+            section("Gender", listOf<Pair<String?, String>>(null to "Both", "male" to "Male", "female" to "Female"), gender) { gender = it }
+        }
+
+        val buttons = LinearLayout(c).apply { orientation = HORIZONTAL }
+        val clear = c.label("Clear", 15f, Night.text, medium = true).apply {
+            gravity = Gravity.CENTER
+            background = c.box(Night.charcoal, Night.border, 10)
+            setPadding(0, c.dp(12), 0, c.dp(12))
+            setOnClickListener {
+                branch = null; era = null; group = null; gender = null
+                refresh()
+                d.dismiss()
+            }
+        }
+        val show = c.label("Show results", 15f, Night.navy, medium = true).apply {
+            gravity = Gravity.CENTER
+            background = c.box(Night.accent, null, 10)
+            setPadding(0, c.dp(12), 0, c.dp(12))
+            setOnClickListener { d.dismiss() }
+        }
+        buttons.addView(clear, lp(0, WRAP, 1f).margins(r = c.dp(8)))
+        buttons.addView(show, lp(0, WRAP, 1f))
+        col.addView(buttons, lp().margins(t = c.dp(16)))
+
+        d.setContentView(col)
+        d.window?.apply {
+            setLayout(MATCH, WRAP)
+            setGravity(Gravity.BOTTOM)
+            setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+        }
+        d.show()
     }
 
     private fun searchField(): EditText = EditText(context).apply {
@@ -139,42 +185,47 @@ class CatalogView(
                 e.matches(tokens)
         }
         adapter.notifyDataSetChanged()
+        styleFilterButton()
     }
 
     private class EntryRow(context: Context) : LinearLayout(context) {
+        private val pic = ImageView(context)
         private val title = context.label("", 15f, medium = true)
-        private val tag = context.label("", 11f, Night.accent, medium = true)
-        private val summary = context.label("", 13f)
-        private val meta = LinearLayout(context).apply { orientation = HORIZONTAL }
+        private val summary = context.label("", 13f, Night.muted)
+        private val tag = LinearLayout(context)
 
         init {
             orientation = VERTICAL
-            setPadding(context.dp(16), context.dp(5), context.dp(16), context.dp(5))
+            setPadding(context.dp(16), context.dp(4), context.dp(16), context.dp(4))
             val card = LinearLayout(context).apply {
-                orientation = VERTICAL
+                orientation = HORIZONTAL
+                gravity = Gravity.CENTER_VERTICAL
                 background = context.box(Night.charcoal, Night.border, 12)
-                setPadding(context.dp(14), context.dp(12), context.dp(14), context.dp(12))
+                setPadding(context.dp(10), context.dp(10), context.dp(12), context.dp(10))
             }
-            val top = LinearLayout(context).apply { orientation = HORIZONTAL }
-            top.addView(title, lp(0, WRAP, 1f))
-            top.addView(tag, lp(WRAP, WRAP).margins(l = context.dp(8)))
-            card.addView(top, lp())
-            card.addView(summary, lp().margins(t = context.dp(4)))
-            card.addView(meta, lp().margins(t = context.dp(8)))
+            pic.scaleType = ImageView.ScaleType.FIT_CENTER
+            pic.background = context.box(Night.raised, null, 8)
+            card.addView(pic, lp(context.dp(44), context.dp(44)).margins(r = context.dp(10)))
+            val col = LinearLayout(context).apply { orientation = VERTICAL }
+            title.maxLines = 2
+            title.ellipsize = TextUtils.TruncateAt.END
+            summary.maxLines = 1
+            summary.ellipsize = TextUtils.TruncateAt.END
+            col.addView(title, lp())
+            col.addView(summary, lp().margins(t = context.dp(2)))
+            card.addView(col, lp(0, WRAP, 1f))
+            card.addView(tag, lp(WRAP, WRAP).margins(l = context.dp(8)))
             addView(card, lp())
         }
 
-        fun bind(e: Entry) {
+        fun bind(e: Entry, showBranch: Boolean) {
             title.text = e.name
-            tag.text = when {
-                e.branches.size >= 4 -> "ALL BRANCHES"
-                else -> e.branches.joinToString(" / ") { Branches.short(it).uppercase() }
-            }
-            summary.text = e.summary
-            meta.removeAllViews()
-            meta.addView(context.proofChip(e.proof), lp(WRAP, WRAP).margins(r = context.dp(6)))
-            meta.addView(context.pill(e.group), lp(WRAP, WRAP).margins(r = context.dp(6)))
-            e.years()?.let { meta.addView(context.pill(it), lp(WRAP, WRAP)) }
+            val bmp = context.loadAssetImage(e.image)
+            if (bmp != null) pic.setImageBitmap(bmp) else pic.setImageDrawable(null)
+            val first = e.summary.trim()
+            summary.text = if (showBranch) e.branches.joinToString("/") { Branches.short(it) } + " \u00B7 " + first else first
+            tag.removeAllViews()
+            tag.addView(context.proofChip(e.proof))
         }
     }
 }

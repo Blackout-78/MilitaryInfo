@@ -79,10 +79,11 @@ fun Context.styleChip(chip: TextView, selected: Boolean) {
 class ChipRow(
     private val context: Context,
     options: List<Pair<String?, String>>,
+    initial: String? = null,
     private val onPick: (String?) -> Unit
 ) {
     private val chips = ArrayList<Pair<String?, TextView>>()
-    private var selected: String? = null
+    private var selected: String? = initial
     val view: HorizontalScrollView = HorizontalScrollView(context).apply {
         isHorizontalScrollBarEnabled = false
         overScrollMode = View.OVER_SCROLL_NEVER
@@ -91,7 +92,7 @@ class ChipRow(
     init {
         val row = LinearLayout(context).apply { orientation = LinearLayout.HORIZONTAL }
         options.forEachIndexed { i, (key, text) ->
-            val c = context.chip(text, i == 0)
+            val c = context.chip(text, key == initial)
             c.setOnClickListener { pick(key) }
             row.addView(c, lp(WRAP, WRAP).margins(r = context.dp(6)))
             chips.add(key to c)

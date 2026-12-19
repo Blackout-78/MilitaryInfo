@@ -13,8 +13,8 @@ android {
         applicationId = "com.militaryinfo.app"
         minSdk = 26
         targetSdk = 34
-        versionCode = 62
-        versionName = "0.24.0"
+        versionCode = 63
+        versionName = "0.24.1"
     }
 
     buildFeatures {

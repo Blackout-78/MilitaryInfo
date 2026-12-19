@@ -47,34 +47,29 @@ class DetailView(
         if (entry.image != "none") body.addView(c.imageBox(entry.image, 180), lp())
         body.addView(c.label(entry.name, 22f, medium = true), lp().margins(t = c.dp(14)))
 
+        val sourceFact = entry.facts.firstOrNull { it.startsWith("Source status:") }
         val tags = LinearLayout(c).apply { orientation = HORIZONTAL }
         tags.addView(c.proofChip(entry.proof), lp(WRAP, WRAP).margins(r = c.dp(6)))
-        tags.addView(c.pill(entry.group), lp(WRAP, WRAP).margins(r = c.dp(6)))
-        entry.years()?.let { tags.addView(c.pill(it), lp(WRAP, WRAP)) }
+        sourceFact?.let {
+            val ok = it.contains("Sourced and confirmed")
+            tags.addView(c.pill(if (ok) "Sourced and confirmed" else "Unsourced"), lp(WRAP, WRAP))
+        }
         body.addView(tags, lp().margins(t = c.dp(8)))
 
-        val branchText = entry.branches.joinToString(", ") { Branches.short(it) }
-        body.addView(c.label("Branches: $branchText", 12f, Night.muted), lp().margins(t = c.dp(8)))
-        val eraText = entry.eras.joinToString(", ") { Eras.label(it) }
-        body.addView(c.label("Eras: $eraText", 12f, Night.muted), lp().margins(t = c.dp(2)))
-
-        body.addView(c.label(entry.summary, 15f), lp().margins(t = c.dp(14)))
-
-        entry.remember?.let { hook ->
-            val card = LinearLayout(c).apply {
-                orientation = VERTICAL
-                background = c.box(Night.raised, Night.accent, 10)
-                setPadding(c.dp(14), c.dp(10), c.dp(14), c.dp(10))
-            }
-            card.addView(c.label("Remember it", 12f, Night.accent, medium = true))
-            card.addView(c.label(hook, 14f), lp().margins(t = c.dp(2)))
-            body.addView(card, lp().margins(t = c.dp(14)))
+        val earnedTab = entry.tab == "badges" || entry.tab == "medals"
+        card(body, if (earnedTab) "How it is earned" else "About") {
+            it.addView(c.label(entry.summary, 15f), lp())
         }
 
-        if (entry.facts.isNotEmpty()) {
-            heading(body, "Key facts")
-            entry.facts.forEach { f ->
-                body.addView(c.label("•  $f", 14f), lp().margins(t = c.dp(4)))
+        if (earnedTab) {
+            val est = entry.facts.firstOrNull { it.startsWith("Established") }
+            est?.let { f ->
+                val text = f.removePrefix("Established:").trim().replace(Regex("\\s*\\(para[^)]*\\)"), "")
+                card(body, "Established") { it.addView(c.label(text, 15f), lp()) }
+            }
+        } else if (entry.facts.isNotEmpty()) {
+            card(body, "Details") { col ->
+                entry.facts.forEach { f -> col.addView(c.label("\u2022  $f", 14f), lp().margins(t = c.dp(3))) }
             }
         }
 
@@ -88,28 +83,47 @@ class DetailView(
             entry.variants.forEach { body.addView(variantCard(it), lp().margins(t = c.dp(8))) }
         }
 
-        entry.attachments.forEach { a ->
-            heading(body, if (entry.tab == Tab.BADGES.key) "Hangs underneath: ${a.name}" else "Worn with: ${a.name}")
-            val target = a.link?.let { id -> allEntries.firstOrNull { it.id == id } }
-            if (target != null) {
-                val open = c.label("Open ${target.name}  \u203A", 14f, Night.accent, medium = true)
-                open.setPadding(0, c.dp(8), 0, c.dp(8))
-                open.setOnClickListener { onOpen(target) }
-                body.addView(open, lp().margins(t = c.dp(4)))
+        if (entry.attachments.isNotEmpty()) {
+            card(body, "Related") { col ->
+                entry.attachments.forEach { a ->
+                    val target = a.link?.let { id -> allEntries.firstOrNull { it.id == id } }
+                    val row = LinearLayout(c).apply {
+                        orientation = HORIZONTAL
+                        gravity = Gravity.CENTER_VERTICAL
+                        setPadding(0, c.dp(8), 0, c.dp(8))
+                    }
+                    row.addView(c.label(target?.name ?: a.name, 14f, if (target != null) Night.accent else Night.text), lp(0, WRAP, 1f))
+                    if (target != null) {
+                        row.addView(c.label("\u203A", 18f, Night.accent), lp(WRAP, WRAP))
+                        row.setOnClickListener { onOpen(target) }
+                    }
+                    col.addView(row, lp())
+                    a.note?.let { col.addView(c.label(it, 12f, Night.muted), lp()) }
+                    a.variants.forEach { col.addView(variantCard(it), lp().margins(t = c.dp(6))) }
+                }
             }
-            a.note?.let { body.addView(c.label(it, 13f, Night.muted), lp().margins(t = c.dp(4))) }
-            a.variants.forEach { body.addView(variantCard(it), lp().margins(t = c.dp(8))) }
         }
 
-        heading(body, "Source")
-        if (entry.sources.isEmpty()) {
-            body.addView(
-                c.label("No source yet. This entry stays unverified until one is added.", 13f, Night.muted),
-                lp().margins(t = c.dp(4))
-            )
-        } else {
-            entry.sources.forEach { body.addView(c.label("•  $it", 13f, Night.muted), lp().margins(t = c.dp(4))) }
+        card(body, "Sources") { col ->
+            if (entry.sources.isEmpty()) {
+                col.addView(c.label("No source yet. This entry stays unverified until one is added.", 13f, Night.muted), lp())
+            } else {
+                entry.sources.forEach { col.addView(c.label("\u2022  $it", 13f, Night.muted), lp().margins(t = c.dp(3))) }
+            }
+            sourceFact?.let { col.addView(c.label(it.removePrefix("Source status:").trim(), 13f, Night.muted), lp().margins(t = c.dp(6))) }
         }
+    }
+
+    private fun card(body: LinearLayout, head: String, fill: (LinearLayout) -> Unit) {
+        val c = context
+        val box = LinearLayout(c).apply {
+            orientation = VERTICAL
+            background = c.box(Night.charcoal, Night.border, 12)
+            setPadding(c.dp(14), c.dp(10), c.dp(14), c.dp(12))
+        }
+        box.addView(c.label(head, 12f, Night.accent, medium = true), lp().margins(b = c.dp(4)))
+        fill(box)
+        body.addView(box, lp().margins(t = c.dp(12)))
     }
 
     private fun heading(body: LinearLayout, text: String) {
