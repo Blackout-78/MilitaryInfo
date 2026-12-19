@@ -21918,7 +21918,8 @@
         "Wikipedia: Combat service identification badge - https://en.wikipedia.org/wiki/Combat_service_identification_badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Combat_service_identification_badge_of_the_101st_Airborne_Division.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-combat-service-identification-badge.png"
     },
     {
       "id": "b-drill-sergeant-identification-badge",
@@ -21947,7 +21948,8 @@
         "Army.mil: History of the Drill Sergeant - https://www.army.mil/drillsergeant/history.html",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/DrillInstructBadge.gif (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-drill-sergeant-identification-badge.png"
     },
     {
       "id": "b-u-s-army-recruiter-identification-badge",
@@ -22002,7 +22004,8 @@
         "Wikipedia: Master Gunner Identification Badge - https://en.wikipedia.org/wiki/Master_Gunner_Identification_Badge",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Master_Gunner_Identification_Badge.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-master-gunner-identification-badge.png"
     },
     {
       "id": "b-army-career-counselor-identification-badge",
@@ -22058,7 +22061,8 @@
         "Wikipedia: United States recruiter badges - https://en.wikipedia.org/wiki/United_States_recruiter_badges",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/ArmyNationalGuardRecruiter.jpg (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-army-national-guard-recruiting-and-retention-identification-badge-basic-senior-expert.png"
     },
     {
       "id": "b-instructor-identification-badge-basic-senior-master",
@@ -22143,7 +22147,8 @@
         "Defense News: Army unveils Mariner and Mountaineer badges - https://www.defensenews.com/news/your-army/2025/03/20/army-unveils-new-mariner-and-mountaineer-badges/",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/United_States_Army_Mariner_Badge%2C_basic_grade.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-mariner-badge-basic-senior-master.png"
     },
     {
       "id": "b-marksman-qualification-badge",
@@ -22277,7 +22282,8 @@
         "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Distinguished_Rifle_Badge.PNG (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-distinguished-rifleman-badge.png"
     },
     {
       "id": "b-distinguished-pistol-shot-badge",
@@ -22304,7 +22310,8 @@
         "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
         "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-distinguished-pistol-shot-badge.png"
     },
     {
       "id": "b-national-trophy-match-badge",
