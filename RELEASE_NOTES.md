@@ -1,3 +1,10 @@
+## 0.24.3
+- Army badges: 45 of the badges added in 0.23.0 now show a picture, each credited in CREDITS.md. New this version: Drill Sergeant, Mariner, Distinguished Pistol Shot, Distinguished Rifleman, National Guard Recruiting, Master Gunner (concept drawing), Combat Service ID, Airborne tab, Army Recruiter and Distinguished International Shooter.
+- 10 Army badges still have no picture because no free Army picture exists yet: PT, Career Counselor, Retired Service, Marksman, Sharpshooter, Expert, National Trophy Match, Interservice Competition and the two Excellence-in-Competition badges.
+- Mockups: list and detail layouts unchanged from 0.24.1. Home and branch page are in docs/mockups/home-and-branch-0.24.0.png.
+
+![Home and branch page mockup](https://raw.githubusercontent.com/Blackout-78/MilitaryInfo/main/docs/mockups/home-and-branch-0.24.0.png)
+
 ## 0.24.2
 - Army badges: 35 more badges now show a picture (combat badge awards, master badges, aviator, flight surgeon, aviation, EOD, parachutist, free fall, space, driver and mechanic, Presidential, Vice Presidential, Secretary of Defense, instructor). Later awards and combat jump versions show the base design, and the text says so.
 - 20 badges still have no picture: PT, Airborne tab, CSIB, Drill Sergeant, Recruiter, Master Gunner, Career Counselor, National Guard Recruiting, Retired Service, Mariner and the marksmanship and competition badges. A picture search for them is queued.
