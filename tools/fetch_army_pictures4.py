@@ -15,6 +15,7 @@ def get(url):
 COMMONS = {
  "b-excellence-in-competition-rifleman-badge": ("File:US Army EIC Badges.png", (0, 0.17, 0.5, 1.0)),
  "b-excellence-in-competition-pistol-shot-badge": ("File:US Army Excellence-in-Competition Pistol Badge.png", None),
+ "b-army-physical-fitness-badge": ("File:United States Army Physical Fitness Badge.gif", None),
  "b-interservice-competition-badge": ("File:Army Interservice Competition Badge.jpg", None),
 }
 B = "https://www.army.mil/e2/images/rv7/uniforms/badges/service/"

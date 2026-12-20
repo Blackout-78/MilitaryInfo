@@ -21805,7 +21805,8 @@
         "ALARACT 435/2011 - https://webarchive.library.unt.edu/web/20130223191106/https:/www.armyg1.army.mil/hr/uniform/docs/ALARACT_435-2011.pdf",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Airborne_Blue_and_White_Tab.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-airborne-tab.png"
     },
     {
       "id": "b-presidential-service-identification-badge",
@@ -21976,7 +21977,8 @@
         "Wikipedia: Uniform Service Recruiter Badges (United States) - https://en.wikipedia.org/wiki/Uniform_Service_Recruiter_Badges_(United_States)",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Silver_Recruiter_Badge.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-u-s-army-recruiter-identification-badge.png"
     },
     {
       "id": "b-master-gunner-identification-badge",
@@ -22034,7 +22036,8 @@
         "32 CFR 578.114 - https://chanrobles.com/usa/uslaws/cfr/title32/32-3.1.1.6.27.0.15.114.php",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/Career_Counselor_Badge.gif (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-army-career-counselor-identification-badge.png"
     },
     {
       "id": "b-army-national-guard-recruiting-and-retention-identification-badge-basic-senior-expert",
@@ -22117,7 +22120,8 @@
         "RallyPoint: revised Retired Service ID badge - https://rallypoint.com/answers/new-revised-army-retired-service-identification-badge",
         "DA PAM 670-1 ch. 22 - https://ar670.com/guide/da-pam-670-1-22-17-identification-badges/",
         "Name and group from DA PAM 670-1 (2021). Details from the sources listed. Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-retired-service-identification-badge.png"
     },
     {
       "id": "b-mariner-badge-basic-senior-master",
@@ -22174,7 +22178,8 @@
         "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
         "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-marksman-qualification-badge.png"
     },
     {
       "id": "b-sharpshooter-qualification-badge",
@@ -22200,7 +22205,8 @@
         "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
         "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-sharpshooter-qualification-badge.png"
     },
     {
       "id": "b-expert-qualification-badge",
@@ -22227,7 +22233,8 @@
         "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Expert_Marksmanship_Qualification_Badge-Generic.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-expert-qualification-badge.png"
     },
     {
       "id": "b-distinguished-international-shooter-badge",
@@ -22254,7 +22261,8 @@
         "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
         "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-distinguished-international-shooter-badge.png"
     },
     {
       "id": "b-distinguished-rifleman-badge",
@@ -22364,7 +22372,8 @@
         "DA PAM 670-1 (26 Jan 2021) ch. 22 badge list, via ar670.com - https://www.ar670.com/2018/12/21/combat-and-special-skill-badges-and-tabs/",
         "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-interservice-competition-badge.png"
     },
     {
       "id": "b-excellence-in-competition-rifleman-badge",
@@ -22392,7 +22401,8 @@
         "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_EIC_Badges.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-excellence-in-competition-rifleman-badge.png"
     },
     {
       "id": "b-excellence-in-competition-pistol-shot-badge",
@@ -22420,7 +22430,8 @@
         "Wikipedia: Marksmanship badges (United States) - https://en.wikipedia.org/wiki/Marksmanship_badges_(United_States)",
         "Picture: Wikimedia Commons (US government insignia, public domain per file page) - https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Excellence-in-Competition_Pistol_Badge.png (picture fetched at build time, not bundled yet)",
         "Name and group from DA PAM 670-1 (2021). Description and how earned from Wikipedia (secondary). Check against AR 600-8-22 before release."
-      ]
+      ],
+      "image": "badges/b-excellence-in-competition-pistol-shot-badge.png"
     },
     {
       "id": "b-parachutist-badge-with-combat-jump-devices-master",
