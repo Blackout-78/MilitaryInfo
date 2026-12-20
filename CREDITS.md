@@ -1,0 +1,8 @@
+| b-excellence-in-competition-rifleman-badge | US Army EIC Badges.png (cropped) | Public domain | User:McChizzle | https://commons.wikimedia.org/wiki/File:US_Army_EIC_Badges.png |
+| b-excellence-in-competition-pistol-shot-badge | US Army Excellence-in-Competition Pistol Badge.png | Public domain | User:McChizzle | https://commons.wikimedia.org/wiki/File:US_Army_Excellence-in-Competition_Pistol_Badge.png |
+| b-interservice-competition-badge | Army Interservice Competition Badge.jpg | Public domain | User:McChizzle | https://commons.wikimedia.org/wiki/File:Army_Interservice_Competition_Badge.jpg |
+| b-army-career-counselor-identification-badge | Army_Career_Counselor_Identification_Badge_large.jpg | U.S. Government work (U.S. Army) | U.S. Army | https://www.army.mil/e2/images/rv7/uniforms/badges/service/Army_Career_Counselor_Identification_Badge_large.jpg |
+| b-retired-service-identification-badge | Retired_Service_Identification_Badge_large.jpg | U.S. Government work (U.S. Army) | U.S. Army | https://www.army.mil/e2/images/rv7/uniforms/badges/service/Retired_Service_Identification_Badge_large.jpg |
+| b-marksman-qualification-badge | Marksmanship_Badge_large.jpg | U.S. Government work (U.S. Army) | U.S. Army | https://www.army.mil/e2/images/rv7/uniforms/badges/service/Marksmanship_Badge_large.jpg |
+| b-sharpshooter-qualification-badge | Sharpshooter_Marksmanship_Badge_large.jpg | U.S. Government work (U.S. Army) | U.S. Army | https://www.army.mil/e2/images/rv7/uniforms/badges/service/Sharpshooter_Marksmanship_Badge_large.jpg |
+| b-expert-qualification-badge | Expert_Marksmenship_Badge_large.jpg | U.S. Government work (U.S. Army) | U.S. Army | https://www.army.mil/e2/images/rv7/uniforms/badges/service/Expert_Marksmenship_Badge_large.jpg |
